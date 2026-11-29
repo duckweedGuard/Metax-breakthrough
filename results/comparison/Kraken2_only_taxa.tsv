@@ -1,0 +1,2462 @@
+taxid	taxon_name
+9	Buchnera aphidicola
+11	Cellulomonas gilvus
+35	Corallococcus macrosporus
+41	Stigmatella aurantiaca
+48	Archangium gephyra
+52	Chondromyces crocatus
+56	Sorangium cellulosum
+106	Runella slithyformis
+143	Borrelia anserina
+144	Borrelia coriaceae
+158	Treponema denticola
+159	Brachyspira hyodysenteriae
+162	Treponema phagedenis
+196	Campylobacter fetus
+197	Campylobacter jejuni
+198	Campylobacter hyointestinalis
+199	Campylobacter concisus
+200	Campylobacter curvus
+203	Campylobacter rectus
+206	Campylobacter sputorum
+210	Helicobacter pylori
+217	Helicobacter mustelae
+247	Empedobacter brevis
+254	Chryseobacterium indoltheticum
+256	Myroides odoratus
+259	Sphingobacterium thalpophilum
+274	Thermus thermophilus
+287	Pseudomonas aeruginosa
+292	Burkholderia cepacia
+298	Pseudomonas marginalis
+316	Stutzerimonas stutzeri
+329	Ralstonia pickettii
+339	Xanthomonas campestris
+358	Agrobacterium tumefaciens
+373	Agrobacterium vitis
+380	Sinorhizobium fredii
+384	Rhizobium leguminosarum
+398	Rhizobium tropici
+399	Neorhizobium galegae
+414	Methylococcus capsulatus
+446	Legionella pneumophila
+450	Legionella longbeachae
+470	Acinetobacter baumannii
+483	Neisseria cinerea
+484	Neisseria flavescens
+487	Neisseria meningitidis
+488	Neisseria mucosa
+490	Neisseria sicca
+496	Neisseria macacae
+505	Kingella oralis
+511	Alcaligenes faecalis
+518	Bordetella bronchiseptica
+536	Chromobacterium violaceum
+548	Klebsiella aerogenes
+549	Pantoea agglomerans
+556	Dickeya chrysanthemi
+562	Escherichia coli
+564	Escherichia fergusonii
+573	Klebsiella pneumoniae
+582	Morganella morganii
+587	Providencia rettgeri
+615	Serratia marcescens
+632	Yersinia pestis
+636	Edwardsiella tarda
+644	Aeromonas hydrophila
+645	Aeromonas salmonicida
+648	Aeromonas caviae
+651	Aeromonas media
+654	Aeromonas veronii
+659	Photobacterium phosphoreum
+666	Vibrio cholerae
+668	Aliivibrio fischeri
+670	Vibrio parahaemolyticus
+672	Vibrio vulnificus
+687	Vibrio gazogenes
+715	Actinobacillus pleuropneumoniae
+718	Actinobacillus equuli
+726	Haemophilus haemolyticus
+727	Haemophilus influenzae
+729	Haemophilus parainfluenzae
+730	[Haemophilus] ducreyi
+732	Aggregatibacter aphrophilus
+738	Glaesserella parasuis
+747	Pasteurella multocida
+750	Gallibacterium anatis
+762	Avibacterium volantium
+807	Bartonella elizabethae
+817	Bacteroides fragilis
+818	Bacteroides thetaiotaomicron
+820	Bacteroides uniformis
+821	Phocaeicola vulgatus
+823	Parabacteroides distasonis
+827	Campylobacter ureolyticus
+831	Butyrivibrio fibrisolvens
+833	Fibrobacter succinogenes
+837	Porphyromonas gingivalis
+839	Xylanibacter ruminicola
+847	Oxalobacter formigenes
+850	Fusobacterium mortiferum
+851	Fusobacterium nucleatum
+853	Faecalibacterium prausnitzii
+856	Fusobacterium varium
+859	Fusobacterium necrophorum
+860	Fusobacterium periodonticum
+879	Megalodesulfovibrio gigas
+901	Desulfovibrio piger
+907	Megasphaera elsdenii
+916	Nitrosomonas eutropha
+926	Thiomonas intermedia
+954	Francisella persica
+959	Bdellovibrio bacteriovorus
+960	Bacteriovorax stolpii
+984	Pedobacter heparinus
+986	Flavobacterium johnsoniae
+999	Bernardetia litoralis
+1004	Chitinophaga sancti
+1019	Capnocytophaga sputigena
+1042	Erythrobacter sp.
+1076	Rhodopseudomonas palustris
+1079	Blastochloris viridis
+1092	Chlorobium limicola
+1102	Prosthecochloris aestuarii
+1108	Chloroflexus aurantiacus
+1126	Microcystis aeruginosa
+1160	Planktothrix agardhii
+1165	Anabaena cylindrica
+1219	Prochlorococcus marinus
+1229	Nitrosococcus oceani
+1246	Leuconostoc lactis
+1247	Oenococcus oeni
+1249	Weissella paramesenteroides
+1252	Leuconostoc carnosum
+1254	Pediococcus acidilactici
+1255	Pediococcus pentosaceus
+1264	Ruminococcus albus
+1270	Micrococcus luteus
+1273	Micrococcus lylae
+1275	Kocuria rosea
+1276	Kytococcus sedentarius
+1280	Staphylococcus aureus
+1286	Staphylococcus simulans
+1288	Staphylococcus xylosus
+1292	Staphylococcus warneri
+1295	Staphylococcus schleiferi
+1296	Mammaliicoccus sciuri
+1302	Streptococcus gordonii
+1303	Streptococcus oralis
+1304	Streptococcus salivarius
+1305	Streptococcus sanguinis
+1307	Streptococcus suis
+1308	Streptococcus thermophilus
+1309	Streptococcus mutans
+1310	Streptococcus sobrinus
+1311	Streptococcus agalactiae
+1313	Streptococcus pneumoniae
+1314	Streptococcus pyogenes
+1318	Streptococcus parasanguinis
+1328	Streptococcus anginosus
+1329	Streptococcus canis
+1334	Streptococcus dysgalactiae
+1335	Streptococcus equinus
+1336	Streptococcus equi
+1338	Streptococcus intermedius
+1340	Streptococcus porcinus
+1343	Streptococcus vestibularis
+1346	Streptococcus iniae
+1348	Streptococcus parauberis
+1352	Enterococcus faecium
+1354	Enterococcus hirae
+1358	Lactococcus lactis
+1359	Lactococcus cremoris
+1363	Lactococcus garvieae
+1376	Aerococcus urinae
+1379	Gemella haemolysans
+1382	Lancefieldella parvula
+1390	Bacillus amyloliquefaciens
+1392	Bacillus anthracis
+1396	Bacillus cereus
+1398	Heyndrickxia coagulans
+1401	Paenibacillus lautus
+1402	Bacillus licheniformis
+1404	Priestia megaterium
+1405	Bacillus mycoides
+1406	Paenibacillus polymyxa
+1408	Bacillus pumilus
+1413	Evansella cellulosilytica
+1423	Bacillus subtilis
+1426	Parageobacillus thermoglucosidasius
+1428	Bacillus thuringiensis
+1452	Bacillus atrophaeus
+1455	Bacillus badius
+1467	Lederbergia lenta
+1474	Sporosarcina pasteurii
+1478	Peribacillus simplex
+1482	Virgibacillus halodenitrificans
+1488	Clostridium acetobutylicum
+1490	Paraclostridium bifermentans
+1491	Clostridium botulinum
+1492	Clostridium butyricum
+1493	Clostridium cellulovorans
+1494	Clostridium cochlearium
+1496	Clostridioides difficile
+1498	Hathewaya histolytica
+1501	Clostridium pasteurianum
+1502	Clostridium perfringens
+1504	Clostridium septicum
+1505	Paraclostridium sordellii
+1509	Clostridium sporogenes
+1513	Clostridium tetani
+1515	Acetivibrio thermocellus
+1519	Clostridium tyrobutyricum
+1520	Clostridium beijerinckii
+1521	Ruminiclostridium cellulolyticum
+1522	[Clostridium] innocuum
+1525	Moorella thermoacetica
+1529	Clostridium cadaveris
+1531	Enterocloster clostridioformis
+1532	Blautia coccoides
+1534	Clostridium kluyveri
+1538	Clostridium ljungdahlii
+1542	Clostridium novyi
+1547	Thomasclavelia ramosa
+1556	Gottschalkia acidurici
+1561	Clostridium baratii
+1571	Sporosarcina ureae
+1579	Lactobacillus acidophilus
+1580	Levilactobacillus brevis
+1581	Lentilactobacillus buchneri
+1583	Weissella confusa
+1584	Lactobacillus delbrueckii
+1587	Lactobacillus helveticus
+1588	Lentilactobacillus hilgardii
+1589	Lactiplantibacillus pentosus
+1590	Lactiplantibacillus plantarum
+1596	Lactobacillus gasseri
+1597	Lacticaseibacillus paracasei
+1598	Limosilactobacillus reuteri
+1599	Latilactobacillus sakei
+1600	Lactobacillus acetotolerans
+1601	Ligilactobacillus agilis
+1602	Companilactobacillus alimentarius
+1603	Amylolactobacillus amylophilus
+1604	Lactobacillus amylovorus
+1607	Loigolactobacillus bifermentans
+1610	Loigolactobacillus coryniformis
+1612	Companilactobacillus farciminis
+1613	Limosilactobacillus fermentum
+1614	Fructilactobacillus fructivorans
+1622	Ligilactobacillus murinus
+1623	Ligilactobacillus ruminis
+1624	Ligilactobacillus salivarius
+1625	Fructilactobacillus sanfranciscensis
+1629	Weissella viridescens
+1632	Limosilactobacillus oris
+1633	Limosilactobacillus vaginalis
+1638	Listeria ivanovii
+1639	Listeria monocytogenes
+1642	Listeria innocua
+1646	Renibacterium salmoninarum
+1648	Erysipelothrix rhusiopathiae
+1655	Actinomyces naeslundii
+1659	Actinomyces israelii
+1660	Schaalia odontolytica
+1661	Trueperella pyogenes
+1680	Bifidobacterium adolescentis
+1683	Bifidobacterium angulatum
+1684	Bifidobacterium asteroides
+1685	Bifidobacterium breve
+1686	Bifidobacterium catenulatum
+1689	Bifidobacterium dentium
+1694	Bifidobacterium pseudolongum
+1697	Corynebacterium ammoniagenes
+1705	Corynebacterium stationis
+1710	Cellulosimicrobium cellulans
+1717	Corynebacterium diphtheriae
+1718	Corynebacterium glutamicum
+1719	Corynebacterium pseudotuberculosis
+1721	Corynebacterium callunae
+1724	Corynebacterium renale
+1725	Corynebacterium xerosis
+1727	Corynebacterium variabile
+1731	Peptoclostridium acidaminophilum
+1744	Propionibacterium freudenreichii
+1750	Arachnia propionica
+1764	Mycobacterium avium
+1773	Mycobacterium tuberculosis
+1799	Mycolicibacterium aichiense
+1824	Nocardia asteroides
+1828	Rhodococcus fascians
+1858	Frankia sp. ArI3
+1888	Streptomyces albus
+1890	Streptomyces antibioticus
+1892	Streptomyces anulatus
+1912	Streptomyces hygroscopicus
+1914	Streptomyces lavendulae
+1916	Streptomyces lividans
+1932	Streptomyces tendae
+1950	Streptomyces peucetius
+1961	Streptomyces virginiae
+2001	Streptosporangium roseum
+2033	Microbacterium testaceum
+2047	Rothia dentocariosa
+2051	Mobiluncus curtisii
+2057	Sphaerobacter thermophilus
+2061	Tsukamurella paurometabola
+2096	Mycoplasmoides gallisepticum
+2098	Metamycoplasma hominis
+2099	Mesomycoplasma hyopneumoniae
+2102	Mycoplasma mycoides
+2120	Mesomycoplasma neurolyticum
+2133	Spiroplasma citri
+2138	Spiroplasma poulsonii
+2139	Spiroplasma clarkii
+2148	Acholeplasma laidlawii
+2149	Mesoplasma entomophilum
+2155	Phytoplasma sp.
+2173	Methanobrevibacter smithii
+2190	Methanocaldococcus jannaschii
+2199	Methanogenium organophilum
+2209	Methanosarcina mazei
+2215	Methanosarcina vacuolata
+2247	Halorubrum lacusprofundi
+2286	Saccharolobus shibatae
+2287	Saccharolobus solfataricus
+2293	Desulfobacter postgatei
+2317	Methanosphaera stadtmanae
+2350	Haliscomenobacter hydrossis
+2358	Desulfomonile tiedjei
+2377	Sporomusa termitida
+2424	Fervidobacterium nodosum
+2426	Teredinibacter turnerae
+2434	Roseobacter denitrificans
+2702	Gardnerella vaginalis
+2718	Cardiobacterium hominis
+2738	Vagococcus fluvialis
+2748	Carnobacterium divergens
+2751	Carnobacterium maltaromaticum
+2756	Brochothrix thermosphacta
+9606	Homo sapiens
+12402	Streptococcus phage EJ-1
+13076	Globicatella sanguinis
+13690	Sphingobium yanoikuyae
+28026	Bifidobacterium pseudocatenulatum
+28028	Corynebacterium flavescens
+28035	Staphylococcus lugdunensis
+28037	Streptococcus mitis
+28038	Latilactobacillus curvatus
+28111	Bacteroides eggerthii
+28116	Bacteroides ovatus
+28118	Odoribacter splanchnicus
+28123	Porphyromonas asaccharolytica
+28124	Porphyromonas endodontalis
+28127	Hoylesella buccalis
+28129	Prevotella denticola
+28131	Prevotella intermedia
+28132	Prevotella melaninogenica
+28133	Prevotella nigrescens
+28135	Segatella oris
+28137	Prevotella veroralis
+28152	Yersinia kristensenii
+28169	Vibrio pelagius
+28171	Vibrio aestuarianus
+28173	Vibrio nigripulchritudo
+28182	Leptospira noguchii
+28188	Capnocytophaga canimorsus
+28197	Aliarcobacter butzleri
+28198	Aliarcobacter cryaerophilus
+28199	Arcobacter nitrofigilis
+28227	Malacoplasma penetrans
+28264	Arcanobacterium haemolyticum
+28446	Anaerotignum propionicum
+28449	Neisseria subflava
+28450	Burkholderia pseudomallei
+28454	Sphingobacterium multivorum
+28901	Salmonella enterica
+29329	Thermoanaerobacterium xylanolyticum
+29341	Clostridium argentinense
+29375	Lacrimispora xylanolytica
+29378	Staphylococcus arlettae
+29379	Staphylococcus auricularis
+29380	Staphylococcus caprae
+29385	Staphylococcus saprophyticus
+29388	Staphylococcus capitis
+29391	Gemella morbillorum
+29394	Dolosigranulum pigrum
+29405	Microlunatus phosphovorus
+29430	Acinetobacter haemolyticus
+29442	Pseudomonas tolaasii
+29447	Xanthomonas albilineans
+29449	Rhizobium etli
+29466	Veillonella parvula
+29510	Turneriella parva
+29546	Lawsonia intracellularis
+29549	Rhodothermus marinus
+29553	Mycoplasmopsis bovirhinis
+29554	Metamycoplasma canadense
+29559	Metamycoplasma hyosynoviae
+31909	Halothermothrix orenii
+32002	Achromobacter denitrificans
+33008	Rhodococcus globerulus
+33010	Cutibacterium avidum
+33011	Cutibacterium granulosum
+33025	Phascolarctobacterium faecium
+33028	Staphylococcus saccharolyticus
+33033	Parvimonas micra
+33035	Blautia producta
+33037	Anaerococcus vaginalis
+33038	Mediterraneibacter gnavus
+33039	[Ruminococcus] torques
+33040	Streptococcus milleri
+33043	Coprococcus eutactus
+33052	Sphingopyxis terrae
+33060	Yersinia mollaretii
+33070	Thermostichus lividus
+33905	Bifidobacterium thermophilum
+33959	Lactobacillus johnsonii
+33962	Lentilactobacillus kefiri
+33964	Leuconostoc citreum
+33970	Melissococcus plutonius
+34062	Moraxella osloensis
+34073	Variovorax paradoxus
+34105	Streptobacillus moniliformis
+35701	Heliomicrobium modesticaldum
+35755	Corynebacterium kutscheri
+35757	Corynebacterium cystitidis
+35760	Bifidobacterium choerinum
+35768	Mycoplasmopsis felifaucium
+35786	Coprothermobacter proteolyticus
+35787	Limosilactobacillus pontis
+36740	Dermabacter hominis
+36745	Clostridium saccharoperbutylacetonicum
+36808	Corynebacterium bovis
+36809	Mycobacteroides abscessus
+36835	[Clostridium] colinum
+36839	Clostridium felsineum
+36845	Clostridium intestinale
+36874	Porphyromonas cangingivalis
+37326	Nocardia brasiliensis
+37637	Corynebacterium pseudodiphtheriticum
+37692	Candidatus Phytoplasma mali
+37919	Rhodococcus opacus
+37923	Rothia kristinae
+38027	Methanosarcina siciliae
+38284	Corynebacterium accolens
+38286	Corynebacterium afermentans
+38288	Corynebacterium genitalium
+38289	Corynebacterium jeikeium
+38290	Corynebacterium macginleyi
+38293	Photobacterium damselae
+38301	Corynebacterium minutissimum
+38302	Corynebacterium mycetoides
+38305	Corynebacterium vitaeruminis
+38308	Gluconobacter frateurii
+38310	Rhodococcus coprophilus
+38313	Shewanella algae
+38986	Alteracholeplasma palmae
+39485	Lachnospira eligens
+39486	Dorea formicigenerans
+39488	Anaerobutyricum hallii
+39491	Agathobacter rectalis
+39496	Eubacterium ventriosum
+39640	Bracoviriform congregatae
+39694	Mycolicibacterium poriferae
+39778	Veillonella dispar
+39791	Corynebacterium glucuronolyticum
+39950	Dialister pneumosintes
+40091	Helcococcus kunzii
+40214	Acinetobacter johnsonii
+40216	Acinetobacter radioresistens
+40223	Methylophaga thalassica
+40520	Blautia obeum
+40545	Sutterella wadsworthensis
+41899	Burkholderia plantarii
+42109	Borreliella andersonii
+42197	Actinosynnema pretiosum
+42256	Rubrobacter radiotolerans
+42353	Nitrosomonas sp.
+42422	Halobacteroides halobius
+42817	Corynebacterium argentoratense
+43080	Sulfolobus islandicus
+43305	Butyrivibrio proteoclasticus
+43348	Mycobacterium branderi
+43357	Kutzneria albida
+43657	Pseudoalteromonas luteoviolacea
+43661	Shewanella benthica
+43674	Jonesia denitrificans
+43675	Rothia mucilaginosa
+43765	Corynebacterium amycolatum
+43768	Corynebacterium matruchotii
+43769	Corynebacterium propinquum
+43770	Corynebacterium striatum
+43771	Corynebacterium urealyticum
+43990	Corynebacterium segmentosum
+44009	Enterococcus dispar
+44010	Mycobacterium conspicuum
+44250	Paenibacillus alvei
+44252	Paenibacillus macerans
+44577	Nitrosomonas ureae
+44750	Corynebacterium auris
+45067	Legionella lansingensis
+45254	Dysgonomonas capnocytophagoides
+45398	Streptomyces griseoviridis
+45498	Helicobacter cholecystus
+45610	Psychrobacter urativorans
+45634	Streptococcus cristatus
+45663	Desulfohalobium retbaense
+45668	Halobacillus litoralis
+45851	Butyrivibrio crossotus
+45972	Staphylococcus pasteuri
+46124	Granulicatella adiacens
+46125	Abiotrophia defectiva
+46126	Staphylococcus chromogenes
+46127	Staphylococcus felis
+46228	[Ruminococcus] lactaris
+46506	Bacteroides stercoris
+46507	Ezakiella coagulans
+46541	Thermosipho melanesiensis
+46680	Pseudomonas nitroreducens
+46867	Clostridium chauvoei
+47493	Limosilactobacillus panis
+47671	Lautropia mirabilis
+47678	Bacteroides caccae
+47715	Lacticaseibacillus rhamnosus
+47763	Streptomyces lydicus
+47951	Vibrio cyclitrophicus
+47960	Guyparkeria halophila
+51173	Ureibacillus thermosphaericus
+51515	Dehalobacterium formicoaceticum
+51663	Pediococcus damnosus
+51664	Lapidilactobacillus dextrinicus
+51665	Aerococcus urinaeequi
+51669	Tetragenococcus halophilus
+52022	Allomeiothermus silvanus
+52133	Acinetobacter venetianus
+52227	Prevotella dentalis
+52694	Acetobacterium wieringae
+53344	Staphylococcus delphini
+53345	Enterococcus durans
+53374	Corynebacterium coyleae
+53431	Nocardia salmonicida
+53442	Eubacterium callanderi
+53443	Blautia hydrogenotrophica
+53444	Fructilactobacillus lindneri
+54005	Peptoniphilus harei
+54006	Peptoniphilus ivorii
+54291	Raoultella ornithinolytica
+55206	Sediminispirochaeta smaragdinae
+55510	Twortvirus twort
+57664	Desulfuromonas thiophila
+57704	Tsukamurella tyrosinosolvens
+57706	Citrobacter braakii
+57975	Burkholderia thailandensis
+58343	Streptomyces canus
+59505	Actinotignum schaalii
+59610	Desulforamulus reducens
+60519	Latilactobacillus graminis
+60520	Lactiplantibacillus paraplantarum
+60550	Burkholderia pyrrocinia
+60552	Burkholderia vietnamiensis
+61015	Staphylococcus succinus
+61592	Corynebacterium durum
+61624	Paenibacillus mucilaginosus
+61635	Paracholeplasma brassicae
+61648	Kluyvera intermedia
+63186	Zobellia galactanivorans
+64104	Bacillus pseudomycoides
+64160	Desulfurobacterium thermolithotrophum
+65058	Corynebacterium ulcerans
+66219	Lachnoclostridium phytofermentans
+66228	Gleimia europaea
+66969	Legionella waltersii
+67308	Streptomyces janthinus
+67780	Edwardsiella ictaluri
+67825	Citrobacter rodentium
+68231	Streptomyces longwoodensis
+68892	Streptococcus infantis
+68895	Cupriavidus basilensis
+68909	Deinococcus geothermalis
+69218	Enterobacter cancerogenus
+69823	Selenomonas sputigena
+69968	Macrococcus bovicus
+70255	Staphylococcus condimenti
+70258	Staphylococcus piscifermentans
+70346	Acinetobacter variabilis
+70775	Pseudomonas plecoglossicida
+70864	Shewanella pealeana
+71254	Corynebacterium confusum
+71452	Enterococcus raffinosus
+71667	Waddlia chondrophila
+71999	Kocuria palustris
+72000	Kocuria rhizophila
+72026	Helcococcus ovis
+74109	Photobacterium profundum
+74426	Collinsella aerofaciens
+74700	Entomoplasma freundtii
+75659	Duganella zoogloeoides
+75906	Thermocrinis ruber
+75985	Mannheimia haemolytica
+76116	Aromatoleum petrolei
+76123	Hoylesella enoeca
+76335	Nostoc sp. ATCC 53789
+76517	Campylobacter hominis
+76594	Cellulophaga baltica
+76761	Pseudomonas veronii
+76853	Solibacillus silvestris
+76857	Fusobacterium polymorphum
+76859	Fusobacterium animalis
+76860	Streptococcus constellatus
+76936	Helicobacter typhlonius
+77635	Bifidobacterium subtile
+78258	Parascardovia denticolens
+78259	Scardovia inopinata
+78398	Pectobacterium odoriferum
+78448	Bifidobacterium pullorum
+79604	Denitrobacterium detoxificans
+79880	Shouchella clausii
+79885	Alkalihalophilus pseudofirmus
+80816	Haliangium ochraceum
+80878	Acidovorax temperans
+81408	Parageobacillus caldoxylosilyticus
+81468	Aminobacterium colombiense
+81947	Vagococcus lutrae
+82135	Fannyhessea vaginae
+82633	Cupriavidus pauculus
+82688	Liquorilactobacillus nagelii
+82801	Desemzia incerta
+82985	Pragia fontium
+83451	Archangium violaceum
+83455	Myxococcus stipitatus
+83526	Companilactobacillus paralimentarius
+83655	Leclercia adecarboxylata
+83683	Lactobacillus amylolyticus
+84030	Lacrimispora saccharolytica
+84032	Clostridium thermosuccinogenes
+84112	Eggerthella lenta
+84135	Gemella sanguinis
+84159	Paramagnetospirillum magneticum
+85404	Mannheimia varigena
+86304	Saccharophagus degradans
+86332	Mogibacterium pumilum
+86663	Bacillus carboniphilus
+86664	Priestia flexa
+87458	Ruoffia tabacinasalis
+87541	Aerococcus christensenii
+87883	Burkholderia multivorans
+88233	Lacticaseibacillus manihotivorans
+88431	Dorea longicatena
+88724	Natrinema versiforme
+88916	Borreliella spielmanii
+89059	Ligilactobacillus acidipiscis
+89093	Ignavigranum ruoffiae
+89152	Peptacetobacter hiranonis
+89153	[Clostridium] hylemonae
+89154	Corynebacterium terpenotabidum
+91844	Candidatus Portiera aleyrodidarum
+92402	Metamycoplasma equirhinis
+92490	Winslowiella toletana
+92758	Mycoplasmoides fastidiosum
+94254	Dyadobacter fermentans
+94625	Brucella intermedia
+94869	Clostridium gasigenes
+95485	Burkholderia stabilis
+95486	Burkholderia cenocepacia
+96232	Legionella lytica
+96468	Nocardia vinacea
+97084	Halobacteriovorax marinus
+97138	Clostridium sp. MD294
+97478	Limosilactobacillus mucosae
+98671	Pseudoglutamicibacter albus
+99807	Corynebacterium auriscanis
+100716	Chloroherpeton thalassium
+100886	Catenibacterium mitsuokai
+101571	Burkholderia ubonensis
+102116	Stanieria cyanosphaera
+102134	Desulfoscipio gibsoniae
+102148	Solobacterium moorei
+103621	Actinomyces urogenitalis
+103855	Bordetella hinzii
+104268	Tenacibaculum mesophilum
+104270	Tenacibaculum ovolyticum
+104663	Chitinophaga filiformis
+104955	Limosilactobacillus frumenti
+106592	Ensifer adhaerens
+106649	Acinetobacter guillouiae
+106654	Acinetobacter nosocomialis
+107445	Pseudomonas sp. A2
+108080	Candidatus Blochmanniella camponoti
+108980	Acinetobacter ursingii
+108981	Acinetobacter schindleri
+109328	Leptotrichia trevisanii
+110322	Sinorhizobium terangae
+111769	Thiothrix unzii
+113107	Streptococcus australis
+113562	Actinoplanes derwentensis
+114090	Pediococcus inopinatus
+114527	Mogibacterium diversum
+114528	Mogibacterium neglectum
+114616	Methylobacterium nodulans
+114883	Mycoplasmopsis equigenitalium
+115778	Leuconostoc gasicomitatum
+116085	Coprococcus catus
+116090	Caloranaerobacter azorensis
+116188	Streptomyces coeruleorubidus
+117207	Sphingopyxis alaskensis
+118000	Denitrovibrio acetiphilus
+118060	Enterococcus rotai
+118126	Methanoculleus chikugoensis
+119206	Aerococcus sanguinicola
+119219	Cupriavidus metallidurans
+119864	Marinomonas mediterranea
+120959	Mycobacterium kubicae
+121428	Sphingobium xenophagum
+121719	Pannonibacter phragmitetus
+128944	Aerococcus urinaehominis
+129338	Geobacillus subterraneus
+129921	Amycolatopsis keratiniphila
+129958	Carboxydothermus hydrogenoformans
+130049	Paenibacillus dendritiformis
+131081	Corynebacterium capitovis
+131110	Schaalia radingae
+131111	Schaalia turicensis
+131318	Corynebacterium felinum
+133453	Caldilinea aerophila
+133926	Olsenella uli
+134034	Corynebacterium freneyi
+134287	secondary endosymbiont of Heteropsylla cubana
+134537	Paraburkholderia fungorum
+134601	Mycolicibacterium goodii
+134821	Ureaplasma parvum
+136857	Corynebacterium testudinoris
+137591	Weissella cibaria
+137732	Granulicatella elegans
+138074	Serratia symbiotica
+138851	Treponema parvum
+139021	Dietzia psychralcaliphila
+141389	Chromohalobacter canadensis
+142650	Mycoplasmopsis phocirhinis
+142864	Cylindrospermum stagnale
+143361	Filifactor alocis
+145262	Methanothermobacter thermautotrophicus
+146827	Corynebacterium simulans
+147206	Collinsella stercoris
+147645	Paracoccus yeei
+148447	Paraburkholderia phymatum
+148814	Apilactobacillus kunkeei
+150120	Shewanella livingstonensis
+151781	Lactobacillus intestinalis
+151895	Pseudopedobacter saltans
+152260	Chloroflexus aggregans
+152331	Lentilactobacillus parabuchneri
+152500	Burkholderia dolosa
+152794	Corynebacterium efficiens
+153493	Conchiformibius steedae
+154288	Turicibacter sanguinis
+155322	Bacillus toyonensis
+155615	Fusobacterium vincentii
+155866	Weissella soli
+156976	Corynebacterium riegelii
+156978	Corynebacterium imitans
+157687	Leptotrichia wadei
+157691	Leptotrichia shahii
+157692	Pseudoleptotrichia goodfellowii
+158327	Hahella chejuensis
+158787	Bifidobacterium scardovii
+158823	Cedecea lapagei
+158836	Enterobacter hormaechei
+158899	Collimonas fungivorans
+159743	Paenibacillus terrae
+160386	Corynebacterium casei
+160453	Enterococcus gilvus
+161154	Thermanaeromonas toyohensis
+161360	Planococcus antarcticus
+161879	Corynebacterium kroppenstedtii
+161895	Corynebacterium phocae
+161896	Corynebacterium camporealensis
+161899	Corynebacterium singulare
+162156	uncultured Bacteroides sp.
+162426	Microbacterium hominis
+163202	Corynebacterium appendicis
+164393	Latilactobacillus fuchuensis
+164546	Cupriavidus taiwanensis
+165096	Weissella koreensis
+165179	Segatella copri
+165435	uncultured Flavobacterium sp.
+166486	Roseburia intestinalis
+169292	Corynebacterium aurimucosum
+169435	Anaerotruncus colihominis
+169480	Rothia amarae
+169679	Clostridium saccharobutylicum
+170573	Staphylococcus pettenkoferi
+171288	Mesomycoplasma molare
+171291	Mycoplasmopsis verecunda
+172042	Rothia aeria
+173480	Gemmatimonas aurantiaca
+173860	Streptomyces rectiverticillatus
+173975	uncultured Shewanella sp.
+174587	Carnobacterium viridans
+174633	Candidatus Kuenenia stuttgartiensis
+176292	Secundilactobacillus malefermentans
+176306	uncultured Methanobacterium sp.
+178399	Marinomonas primoryensis
+179636	Alicycliphilus denitrificans
+179879	Burkholderia anthina
+180282	Delftia tsuruhatensis
+182773	Clostridium isatidis
+184914	Corallococcus coralloides
+185008	Butyrivibrio hungatei
+185642	Mycobacterium parmense
+187101	Sneathia vaginalis
+187452	Pediococcus claussenii
+187491	Corynebacterium glaucum
+189381	Rossellomorea marisflavi
+189665	uncultured Trichococcus sp.
+189834	Actinobacillus porcitonsillarum
+190146	Actinotignum urinale
+190895	Vibrio rotiferianus
+191026	Maridesulfovibrio hydrothermalis
+191292	Rhodococcus aetherivorans
+191493	Corynebacterium sphenisci
+191579	Fluviicola taffensis
+191610	Corynebacterium atypicum
+192421	Planococcus maritimus
+195522	Thermococcus nautili
+197162	Deferribacter desulfuricans
+197482	Malaciobacter halophilus
+197614	Streptococcus pasteurianus
+199591	Brevibacterium luteolum
+200415	Caldisphaera lagunensis
+200451	Pseudomonas poae
+202747	Sulfurimonas autotrophica
+202956	Acinetobacter towneri
+203263	Corynebacterium aquilae
+206506	Kerstersia gyiorum
+207809	Sulfolobus tengchongensis
+208223	Kosakonia cowanii
+208224	Enterobacter kobei
+208439	Amycolatopsis japonica
+208479	Enterocloster bolteae
+208602	Nocardia puris
+213418	uncultured Brevundimonas sp.
+214473	Staphylococcus nepalensis
+214851	Subdoligranulum variabile
+215578	Williamsoniiplasma somnilux
+215580	Caldimonas thermodepolymerans
+215691	Thermomonas brevis
+216778	Stenotrophomonas rhizophila
+216816	Bifidobacterium longum
+216933	Spiroplasma chrysopicola
+216935	Spiroplasma culicicola
+216942	Spiroplasma litorale
+216945	Spiroplasma syrphidicola
+216946	Spiroplasma turonicum
+216963	Spiroplasma sp. TIUS-1
+217139	uncultured Acetobacterium sp.
+217159	Clostridium carboxidivorans
+218144	Vagococcus carniphilus
+218284	Rossellomorea vietnamensis
+218289	uncultured Desulfosarcina sp.
+220684	Neobacillus drentensis
+220687	Neobacillus novalis
+221822	Phaeobacter inhibens
+222819	[Phormidium] sp. ETS-05
+223392	Rhodococcus gordoniae
+223967	Methylorubrum populi
+225148	Candidatus Rhabdochlamydia porcellionis
+225326	Corynebacterium halotolerans
+225848	Shewanella psychrophila
+227319	Corynebacterium ciconiae
+227942	Limosilactobacillus gastricus
+227945	Lactobacillus ultunensis
+228229	Ligilactobacillus saerimneri
+228899	Peribacillus asahii
+230361	Methanobrevibacter millerae
+231049	Furfurilactobacillus rossiae
+233181	Candidatus Kinetoplastibacterium blastocrithidii
+234827	Candidatus Midichloria mitochondrii
+234828	Corynebacterium caspium
+236753	Fastidiosipila sanguinis
+237258	Cloacibacterium normanense
+238834	Clostridium estertheticum
+239745	uncultured Desulfobulbus sp.
+239935	Akkermansia muciniphila
+240139	uncultured Desulfobacter sp.
+240427	Secundilactobacillus paracollinoides
+241425	Crinalium epipsammum
+243899	endosymbiont 'TC1' of Trimyema compressum
+244596	Hoeflea phototrophica
+248026	Cupriavidus pinatubonensis
+248039	Mucispirillum schaedleri
+248315	Veillonella rodentium
+249188	Haemophilus pittmaniae
+251749	Phaeocystis globosa virus
+253239	Ethanoligenens harbinense
+254247	Aquicella siphonis
+254785	Streptococcus halichoeri
+255247	Fictibacillus arsenicus
+255507	Aliarcobacter cibarius
+256701	Glutamicibacter arilaitensis
+257758	Streptococcus pseudopneumoniae
+258224	Corynebacterium resistens
+260554	Bacillus halotolerans
+261299	Intestinibacter bartlettii
+261302	Paraburkholderia phytofirmans
+261654	Micromonospora auratinigra
+263765	uncultured Tolumonas sp.
+264636	Acholeplasma hippikon
+265175	Kingella potus
+265426	Pontibacillus chungwhensis
+266748	Kaistella antarctica
+267363	Levilactobacillus zymae
+267818	Lactobacillus kefiranofaciens
+269673	Sporolactobacillus terrae
+270351	Methylobacterium aquaticum
+271098	Shewanella halifaxensis
+271865	[Ochrobactrum] quorumnocens
+273136	Mycoplasma amphoriforme
+273384	Brevibacterium aurantiacum
+273677	Microbacterium oleivorans
+274537	Chlorobaculum limnaeum
+279359	Christiangramia echinicola
+279826	Mesobacillus foraminis
+279828	Microcella alkaliphila
+280145	Acinetobacter colistiniresistens
+282402	Prevotella multiformis
+283734	Staphylococcus pseudintermedius
+284581	Priestia koreensis
+285983	Mesobacillus subterraneus
+288000	Bradyrhizobium sp. BTAi1
+290053	Bacteroides helcogenes
+290110	Xenorhabdus budapestensis
+290399	Arthrobacter sp. FB24
+291048	Caminibacter mediatlanticus
+291644	Bacteroides salyersiae
+291645	Bacteroides nordii
+291990	Thermosediminibacter oceani
+292029	Kayvirus G1
+292566	Dactylococcopsis salina
+292800	Flavonifractor plautii
+293387	Bacillus altitudinis
+294671	Methanobrevibacter olleyae
+296544	Sphingomonas bisphenolicum
+296745	Caldalkalibacillus thermarum
+299767	Enterobacter ludwigii
+300876	Vibrio europaeus
+301301	Roseburia hominis
+301585	Spiroplasma platyhelix
+301953	Caldicellulosiruptor acetigenus
+302167	Virgibacillus dokdonensis
+302406	Advenella mimigardefordensis
+303541	Lactobacillus apis
+304207	Schleiferilactobacillus harbinensis
+305719	Segatella baroniae
+308354	Staphylococcus simiae
+311182	Denitratisoma oestradiolicum
+312277	Flavobacterium indicum
+312285	Trueperella bialowiezensis
+312306	Pseudomonas entomophila
+312539	Acidianus sulfidivorans
+313985	Trichlorobacter lovleyi
+314281	Pseudoalteromonas tunicata
+315358	Spiroplasma eriocheiris
+315405	Streptococcus gallolyticus
+317936	Nostoc sp. PCC 7107
+319706	Mycolicibacterium phocaicum
+320787	Cyclobacterium amurskyense
+321318	Dietzia cinnamea
+322095	Porphyromonas somerae
+322509	Dietzia kunjamensis
+324078	Mesoplasma coleopterae
+324079	Spiroplasma tabanidicola
+327575	Capnocytophaga leadbetteri
+328812	Parabacteroides goldsteinii
+328813	Alistipes onderdonkii
+328814	Alistipes shahii
+329854	Bacteroides intestinalis
+332101	Clostridium drakei
+332158	Larkinella insperata
+332410	Exiguobacterium sibiricum
+333367	Enterocloster asparagiformis
+334852	Methylobacterium oryzae
+336203	Sphingobium fuliginis
+336810	Candidatus Karelsulcia muelleri
+336988	Oenococcus kitaharae
+338188	Bacteroides finegoldii
+339268	Mycobacterium colombiense
+340146	Exiguobacterium mexicanum
+340268	Tardiphaga alba
+340320	Leucobacter luti
+340345	Actinoalloteichus hymeniacidonis
+349221	Micavibrio aeruginosavorus
+349751	Corynebacterium marinum
+351604	Geotalea uraniireducens
+351672	Xenorhabdus griffiniae
+352475	Shinella zoogloeoides
+352858	Bacillus sp. Y1
+357276	Phocaeicola dorei
+357441	Enterococcus lactis
+359408	Methylotenera mobilis
+360422	Clostridium tagluense
+361101	Streptococcus pseudoporcinus
+361500	Anaerococcus degeneri
+362787	Candidatus Protochlamydia amoebophila
+363852	Pedobacter ginsengisoli
+365349	Pelosinus fermentans
+370622	Aureimonas altamirensis
+371036	Gottfriedia acidiceleris
+371601	Bacteroides xylanisolvens
+373891	Flammeovirga kamogawensis
+375175	Loigolactobacillus backii
+375929	Natranaerobius thermophilus
+376175	Schlegelella aquatica
+376490	Desulfobaculum bizertense
+376805	Phocaeicola salanitronis
+379064	Cyanobacterium aponinum
+379097	Vibrio sinaloensis
+379893	Trabulsiella odontotermitis
+380021	Pseudomonas protegens
+380393	Levilactobacillus namurensis
+381751	Thermocrinis minervae
+383750	Marinomonas arctica
+387090	Phocaeicola coprophilus
+388950	Pontibacter akesuensis
+392416	Companilactobacillus crustorum
+392734	Terriglobus roseus
+393921	Porphyromonas crevioricanis
+394958	Clostridium taeniosporum
+394964	Corynebacterium hansenii
+397865	Barnesiella viscericola
+400065	Streptococcus merionis
+401472	Corynebacterium ureicelerivorans
+404011	Shewanella piezotolerans
+410072	Coprococcus comes
+411483	Faecalibacterium duncaniae
+411486	Clostridium sp. M62/1
+412384	Priestia aryabhattai
+412690	Microterricola viridarii
+413402	Vibrio inusitatus
+413403	Vibrio rarus
+413497	Cronobacter dublinensis
+413882	Caldimonas brevitalea
+414771	Paenibacillus donghaensis
+414778	Planococcus donghaensis
+416344	Burkholderia sp. KJ006
+417203	Mycetohabitans endofungorum
+417368	Enterococcus thailandicus
+418240	Blautia wexlerae
+419479	Jiangella alkaliphila
+420336	Candidatus Epulonipiscium viviparus
+420952	Paraburkholderia bryophila
+420953	Paraburkholderia megapolitana
+423351	Mucilaginibacter paludis
+423477	Veillonella rogosae
+423605	Elusimicrobium minutum
+428712	Jonquetella anthropi
+431306	Acetobacter ghanensis
+433296	Aminipila butyrica
+434014	Variovorax sp. PBL-E5
+436114	Sulfurihydrogenibium sp. YO3AOP1
+436516	Lysinibacillus parviboronicapiens
+437897	Megamonas funiformis
+438033	Ruminococcus gauvreauii
+438856	Methylomarinovum caldicuralii
+441500	Corynebacterium timonense
+441501	Corynebacterium massiliense
+444444	Chelatococcus daeguensis
+445930	Trueperella abortisuis
+446679	Nostoc sphaeroides
+449520	Campylobacter canadensis
+450367	Peribacillus frigoritolerans
+455364	Chrysochromulina ericina virus
+455432	Nocardia terpenica
+456827	Candidatus Cloacimonas acidaminovorans
+461393	Actinomyces massiliensis
+461876	Alkaliphilus oremlandii
+463025	Bordetella bronchialis
+467262	Bacillus sp. T3
+467976	Iamia majanohamensis
+468911	Liquorilactobacillus hordei
+470565	Prevotella histicola
+472569	Devriesea agamarum
+477666	Bacteroides graminisolvens
+477976	Calditerrivibrio nitroreducens
+482957	Burkholderia lata
+483937	Paenibacillus riograndensis
+485448	Thalassomonas haliotis
+487173	Dialister succinatiphilus
+487698	Stenotrophomonas pavanii
+488446	Burkholderia latens
+488447	Burkholderia contaminans
+488730	Burkholderia arboris
+492670	Bacillus velezensis
+495820	Spirobacillus cienkowskii
+496014	Baekduia soli
+496057	Arachidicoccus ginsenosidivorans
+497724	Campylobacter subantarcticus
+497967	Hymenobacter tibetensis
+505249	Malaciobacter marinus
+505341	Gallibacterium salpingitidis
+508451	Lactobacillus taiwanensis
+515350	Micromonospora endophytica
+515415	Microbacterium invictum
+516051	Flagellimonas lutaonensis
+516075	Providencia sneebia
+518898	Marinobacterium sediminicola
+519472	Vagococcus teuberi
+524884	Saccharopolyspora rosea
+528191	Paenibacillus xylanexedens
+530584	Prauserella marina
+540747	Roseovarius indicus
+544580	Actinomyces oris
+544718	Aliarcobacter thereius
+546160	Dietzia lutea
+546871	Friedmanniella luteola
+548914	Elephant endotheliotropic herpesvirus 4
+551996	Mucilaginibacter gossypii
+553239	Vibrio breoganii
+554406	Leptotrichia hongkongensis
+554880	Halobacillus naozhouensis
+555315	Ensifer canadensis
+556288	Brachybacterium saurashtrense
+556325	Neomicrococcus aestuarii
+556499	Propionibacterium acidifaciens
+558152	Chryseobacterium piperi
+561879	Bacillus safensis
+562716	Pseudoalteromonas sp. CF6-2
+563177	Acidianus hospitalis
+566027	Micrococcus yunnanensis
+570161	Marinifilum fragile
+571177	Desulfosarcina alkanivorans
+571915	Corynebacterium mustelae
+573570	Francisella uliginis
+573600	Candidatus Planktophila limnetica
+574650	Micrococcus terreus
+574710	Polaribacter gangjinensis
+575200	Corynebacterium maris
+577386	Niabella yanshanensis
+577492	Mycobacterium paraterrae
+578234	Lactobacillus phage Lv-1
+586733	Staphylococcus devriesei
+589436	Prevotella fusca
+589437	Prevotella scopos
+595468	Gleimia hominis
+603050	Malaciobacter mytili
+616991	Arenibacter algicola
+617123	Lachnoanaerobaculum umeaense
+624315	Phytohabitans suffuscus
+626932	Alistipes indistinctus
+629680	Brevibacterium sandarakinum
+633807	Vagococcus penaei
+634113	Candidatus Arsenophonus lipoptenae
+637971	Levilactobacillus koreensis
+638619	Bifidobacterium actinocoloniiforme
+639313	Hoyosella subflava
+641107	Clostridium sp. DL-VIII
+641148	Neisseria sp. oral taxon 014
+648995	Agrobacterium pusense
+649756	Anaerostipes hadrus
+650003	Vibrio paracholerae
+651561	Chryseobacterium arthrosphaerae
+651822	Fretibacterium fastidiosum
+652716	Prevotella sp. oral taxon 299
+652722	Prevotella sp. oral taxon 313
+656366	Arthrobacter alpinus
+656519	Halanaerobium hydrogeniformans
+657323	Ruminococcus sp. SR1/5
+659243	Bacillus siamensis
+661191	Neokomagataea tanensis
+665099	Cytobacillus oceanisediminis
+666686	Bacillus sp. 1NLA3E
+669359	Geminocystis herdmanii
+673273	uncultured Anaeromusa sp.
+673862	Candidatus Babela massiliensis
+675090	Actinomyces weissii
+678600	Staphylococcus sp. CDC25
+679663	Corynebacterium canis
+680118	Methanothermobacter tenebrarum
+683047	Microbacterium suwonense
+683846	Fervidicoccus fontis
+684066	Streptococcus lactarius
+693075	Caldisericum exile
+699041	Corynebacterium hindlerae
+700220	Blochmannia endosymbiont of Camponotus sp.
+702967	Corynebacterium sp. NML98-0116
+704125	Clostridium gelidum
+706438	Actinomyces sp. oral taxon 171
+708126	Jeotgalibaca dankookensis
+710111	Frankia sp. QA3
+710190	Methanobacterium petrolearium
+710191	Methanobacterium ferruginis
+712122	Actinomyces sp. oral taxon 414
+712150	Aggregatibacter sp. oral taxon 513
+712157	Atopobium sp. oral taxon 416
+712310	Haemophilus sp. oral taxon 036
+712357	Leptotrichia sp. oral taxon 212
+712361	Leptotrichia sp. oral taxon 218
+712362	Leptotrichia sp. oral taxon 221
+712435	Porphyromonas sp. oral taxon 275
+712471	Prevotella sp. oral taxon 475
+712623	Streptococcus sp. oral taxon 061
+712624	Streptococcus sp. oral taxon 064
+712633	Streptococcus sp. oral taxon 431
+712710	Tannerella serpentiformis
+713887	Candidatus Atelocyanobacterium thalassa
+716816	Oceanicoccus sagamiensis
+728066	Pseudarthrobacter equi
+746691	Oceanobacillus kimchii
+751585	Coprococcus sp. ART55/1
+755175	Shewanella seohaensis
+758793	Caballeronia insecticola
+758826	Acidovorax radicis
+759811	Lysinibacillus pakistanensis
+762833	Ligilactobacillus faecis
+766894	Shouchella hunanensis
+795665	Hydrogenophaga sp. PBC
+859144	Cytobacillus gottheilii
+861299	Gemmatirosa kalamazoonensis
+861445	Psychrobacter sanguinis
+863372	Herbaspirillum huttiense
+867595	Porphyromonas pogonae
+871694	Flavobacterium ginsengisoli
+873191	Arcobacter defluvii
+875808	Gordonia sp. NB41Y
+879970	Defluviitalea saccharophila
+881260	Enterobacter bugandensis
+884684	Mageeibacillus indolicus
+885581	Desulfosporosinus acidiphilus
+886478	uncultured Sphaerochaeta sp.
+889453	Alkalitalea saponilacus
+913109	Arcobacter ellisii
+914153	Salinimonas lutimaris
+925818	Methylobacterium sp. AMS5
+931099	Rickettsia endosymbiont of Oedothorax gibbosus
+931244	Alphapapillomavirus 14
+931531	Tunicatimonas pelagia
+936456	Desulfurispirillum indicum
+938155	Companilactobacillus futsaii
+938288	Fenollaria massiliensis
+944492	Amycolatopsis thermalba
+981605	uncultured Amphritea sp.
+983544	Lacinutrix sp. 5H-3-7-4
+983548	Dokdonia sp. 4H-3-7-5
+984207	Sphaerospermopsis torques-reginae
+984307	Paraburkholderia kururiensis
+985002	Staphylococcus argenteus
+985762	Staphylococcus agnetis
+992289	Flavobacterium nitratireducens
+994696	Candidatus Kinetoplastibacterium oncopeltii
+999183	Arcanobacterium canis
+1002546	uncultured Cohaesibacter sp.
+1003110	Micromonospora maris
+1006576	Defluviitoga tunisiensis
+1007676	Companilactobacillus ginsenosidimutans
+1008460	Pyrococcus yayanosii
+1028752	Shewanella aestuarii
+1032072	Malaciobacter molluscorum
+1032243	Campylobacter sp. RM6914
+1032851	Corynebacterium nuruki
+1038856	Planococcus plakortidis
+1041504	Candidatus Arthromitus sp. SFB-rat-Yit
+1048396	Halopenitus persicus
+1050174	Corynebacterium epidermidicanis
+1054033	Arcobacter venerupis
+1055487	Methylotenera versatilis
+1056807	Morococcus cerebrosus
+1071983	Legionella cardiaca
+1072256	Corynebacterium uterequi
+1074311	Vibrio alfacsensis
+1074467	Companilactobacillus heilongjiangensis
+1076124	Phytohabitans flavus
+1076588	Thiolapillus brandeum
+1078471	Serinicoccus profundi
+1084719	Donellivirus gee
+1085644	Allofrancisella frigidaquae
+1100043	Apis mellifera filamentous virus
+1112103	Pseudanabaena galeata
+1114861	Flavobacterium collinsii
+1115758	Romboutsia ilealis
+1117645	Elizabethkingia anophelis
+1118202	Cruoricaptor ignavus
+1121358	Corynebacterium doosanense
+1131707	Sphaerochaeta pleomorpha
+1134435	Thauera humireducens
+1134687	Klebsiella michiganensis
+1137606	Leptospira mayottensis
+1138194	Rhizobium lentis
+1138587	Paraoerskovia sediminicola
+1138822	Lentilactobacillus curieae
+1147042	Staphylococcus phage StB12
+1147044	Staphylococcus phage StB27
+1151742	Lactococcus taiwanensis
+1155388	Clostridium sp. C1
+1155739	Moorena producens
+1156431	Streptococcus ilei
+1160721	Ruminococcus bicirculans (ex Wegman et al. 2014)
+1161942	Ruminococcus champanellensis
+1162633	Weissella diestrammenae
+1163398	Pseudomonas donghuensis
+1170562	Calothrix sp. PCC 6303
+1173583	Mucilaginibacter sabulilitoris
+1177574	Prevotella jejuni
+1178515	Paenibacillus swuensis
+1178516	Spirosoma montaniterrae
+1183377	Pyrococcus sp. ST04
+1185412	Vallitalea guaymasensis
+1190508	Corynebacterium aquatimens
+1191459	Flammeovirga sp. MY04
+1193095	Paucilactobacillus hokkaidonensis
+1196095	Gilliamella apicola
+1198134	Premna leaf curl virus
+1198456	Pseudomonas guguanensis
+1199245	secondary endosymbiont of Ctenarytaina eucalypti
+1204543	Silviavirus SA11
+1206110	Lactobacillus phage phiAQ113
+1207504	Burkholderia pseudomultivorans
+1210884	Gemmata massiliana
+1215089	Planococcus halocryophilus
+1216932	Clostridium bornimense
+1218493	Lactobacillus kullabergensis
+1218494	Lactobacillus helsingborgensis
+1218495	Apilactobacillus apinorum
+1219491	Actinomadura sp. WMMB 499
+1223514	Corynebacterium humireducens
+1223565	Rhizobium sp. Pop5
+1230998	Corynebacterium frankenforstense
+1231000	Corynebacterium lactis
+1232427	Corynebacterium ihumii
+1232428	Megasphaera massiliensis
+1233873	Geobacillus sp. GHH01
+1234680	Streptococcus rubneri
+1234841	Mucilaginibacter xinganensis
+1244531	Campylobacter iguaniorum
+1249552	Pseudohongiella spirulinae
+1261031	Nostoc sp. 'Peltigera membranacea cyanobiont' N6
+1261634	Roseburia sp. 499
+1261635	Roseburia sp. 831b
+1267021	Frischella perrara
+1268041	Frondihabitans sucicola
+1278232	Keratinibaculum paraultunense
+1280948	Hyphomonas atlantica
+1281486	Lactococcus formosensis
+1282737	Flaviflexus salsibiostraticola
+1285901	Tessaracoccus defluvii
+1286698	Crassaminicella profunda
+1287640	Anaerococcus obesiensis
+1288121	Alistipes senegalensis
+1291556	Nonomuraea fuscirosea
+1295642	Parageobacillus genomosp. 1
+1296540	Paucilactobacillus nenjiangensis
+1302235	Arcanobacterium phocisimile
+1302659	Planococcus versutus
+1303590	Bombilactobacillus bombi
+1305740	Marinobacter nanhaiticus
+1306519	Flavobacterium commune
+1306526	Paenibacillus sp. HWE-109
+1310165	Ralstonia pseudosolanacearum
+1318743	Bartonella ancashensis
+1323375	Anoxybacter fermentans
+1324350	Acinetobacter equi
+1328770	Vibrio cortegadensis
+1331682	Brachybacterium ginsengisoli
+1333528	Streptomyces sp. GMY02
+1336740	Corynebacterium atrinae
+1337936	Calothrix sp. 336/3
+1344094	Pseudomonas sp. HN11
+1348114	Pseudoalteromonas piratica
+1348613	Vallitalea pronyensis
+1353976	Neochlamydia sp. S13
+1357545	Richelia sinica
+1357916	Sphingopyxis sp. QXT-31
+1380685	Kroppenstedtia pulmonis
+1382466	Winogradskyella sediminis
+1385715	Hymenobacter qilianensis
+1387557	Caldicellulosiruptor danielii
+1388755	Candidatus Pelagibacter sp. HIMB1321
+1397703	Brasilonema sennae
+1402135	Pseudosulfitobacter pseudonitzschiae
+1404244	Corynebacterium glyciniphilum
+1407071	Acinetobacter sp. TGL-Y2
+1408191	Corynebacterium deserti
+1414719	Corynebacterium jeddahense
+1415574	Psychrobacter sp. LV10R520-6
+1416614	Gloeobacter kilaueensis
+1420917	Marinobacter salarius
+1428684	Exiguobacterium alkaliphilum
+1433513	Streptococcus gwangjuense
+1434100	Methanosarcina sp. MTP4
+1436133	Actinacidiphila bryophytorum
+1448059	Amycolatopsis rhabdoformis
+1448857	Campylobacter corcagiensis
+1448929	Candidatus Fervidibacter sacchari
+1453352	Sediminicola sp. YIK13
+1460447	Terrisporobacter petrolearius
+1463165	Klebsiella quasipneumoniae
+1470088	Lysinibacillus louembei
+1470200	Neisseria arctica
+1470347	Alistipes ihumii
+1471400	Corynebacterium pelargi
+1472417	Butyricimonas paravirosa
+1475485	Alicyclobacillus dauci
+1483604	Kutzneria chonburiensis
+1488356	Streptomyces sp. MBT27
+1492898	Flavisolibacter tropicus
+1497681	Listeria newyorkensis
+1500254	Aneurinibacillus soli
+1501268	Prochlorococcus sp. MIT 0604
+1501662	Streptococcus parasuis
+1503041	Arcanobacterium pinnipediorum
+1503054	Burkholderia stagnalis
+1503055	Burkholderia territorii
+1505596	Blochmannia endosymbiont of Polyrhachis (Hedomyrma) turneri
+1507512	Romboutsia hominis
+1508420	Thermotoga profunda
+1510150	Permianibacter aggregans
+1513297	Leptospira sp. GIMC2001
+1514105	Erysipelothrix larvae
+1517554	Sphingomonas sp. HMP9
+1521117	Corallococcus sp. EGB
+1522312	Kingella negevensis
+1525218	Sulfitobacter sp. CB2047
+1526927	Planococcus sp. PAMC 21323
+1528099	Lawsonella clevelandensis
+1528104	Geodermatophilus sp. DSM 44513
+1534349	Mycolicibacterium helvum
+1534743	Vibrio hyugaensis
+1535208	Barrientosiimonas endolithica
+1535768	Streptomyces lunaelactis
+1538644	Sphingobacterium sp. ML3W
+1545702	Lactobacillus sp. wkB8
+1547445	Francisella sp. FSC1006
+1547448	Arachnia rubra
+1550024	Ruthenibacterium lactatiformans
+1553431	Mycoavidus cysteinexigens
+1561023	Curtobacterium sp. MR_MD2014
+1563479	Flavobacterium dauae
+1564138	Aliarcobacter faecis
+1566358	Paenibacillus sp. IHBB 10380
+1573676	Citrobacter sp. R56
+1573823	uncultured Draconibacterium sp.
+1576550	Candidatus Kinetoplastibacterium sorsogonicusi
+1579316	Falsihalocynthiibacter arcticus
+1581011	Sulfurospirillum sp. UCH001
+1581038	Bacillus sp. FJAT-22090
+1583098	Fusobacterium hwasookii
+1608628	Candidatus Filomicrobium marinum
+1609546	endosymbiont DhMRE of Dentiscutata heterogama
+1609968	Methanobrevibacter sp. YE315
+1615909	Geminocystis sp. NIES-3708
+1616117	Streptomyces formicae
+1616788	Paenibacillus bovis
+1619313	Duffyella gerundensis
+1622118	Lutibacter profundi
+1628156	uncultured Carboxylicivirga sp.
+1630135	Dermabacter vaginalis
+1631871	Weissella jogaejeotgali
+1637837	Burkholderia savannae
+1637869	Burkholderia sp. MSMB0856
+1639108	Chania multitudinisentens
+1639348	Magnetospirillum sp. ME-1
+1642646	Petrimonas mucosa
+1642647	Proteiniphilum saccharofermentans
+1646498	Acinetobacter sp. TTH0-4
+1648923	Bacillus paralicheniformis
+1652495	Corynebacterium crudilactis
+1653434	Sellimonas intestinalis
+1653480	Alloactinosynnema sp. L-07
+1653831	Blattabacterium cuenoti
+1660078	Campylobacter sp. RM5004
+1663591	Magnetospirillum sp. XM-1
+1664560	Pseudoxanthomonas sp. SE1
+1667168	Dermabacter jinjuensis
+1670830	Egicoccus halophilus
+1675036	Megasphaera hexanoica
+1677857	Acetivibrio saccincola
+1685010	Chryseobacterium glaciei
+1695218	Paenibacillus sp. 32O-W
+1699622	Psychrobacter sp. P2G3
+1702103	Halomicrococcus gelatinilyticus
+1702325	Chelatococcus sp. CO-6
+1704044	Arthrobacter sp. ERGS1:01
+1712261	Pyruvatibacter mobilis
+1712410	Thermanaerosceptrum fracticalcis
+1712516	Paenibacillus baekrokdamisoli
+1714373	Microbacterium sp. No. 7
+1714848	Aquimarina sp. AD1
+1714849	Aquimarina sp. AD10
+1714860	Aquimarina sp. BL5
+1715285	Candidatus Providencia siddallii
+1715691	Cognatishimia activa
+1716143	Pseudodesulfovibrio indicus
+1720083	Acetilactobacillus jinshanensis
+1725232	Candidatus Desulfovibrio trichonymphae
+1729695	Gulosibacter sediminis
+1737425	Corynebacterium provencense
+1738647	uncultured Caproiciproducens sp.
+1742359	Cytobacillus dafuensis
+1743159	Polynucleobacter yangtzensis
+1750535	Fructilactobacillus ixorae
+1751095	Flavobacterium ammoniigenes
+1752063	Fischerella sp. NIES-3754
+1758194	Achromobacter sp. AONIH1
+1758466	Corynebacterium faecale
+1759399	Streptococcus sp. A12
+1761012	Candidatus Formimonas warabiya
+1761789	Halomonas sp. hl-4
+1763363	cyanobacterium endosymbiont of Rhopalodia gibberula
+1763536	Thalassotalea crassostreae
+1763828	Hankyongella ginsenosidimutans
+1765967	Acidihalobacter ferrooxydans
+1775173	Polaribacter pacificus
+1775910	Methylobacterium indicum
+1778678	Paenibacillus psychroresistens
+1780362	Campylobacter geochelonis
+1783348	Corynebacterium guangdongense
+1796616	Blautia pseudococcoides
+1796635	Longicatena caecimuris
+1803846	Flavivirga eckloniae
+1804986	Amycolatopsis albispora
+1805431	Enterococcus saigonensis
+1805933	Rahnella sikkimica
+1806508	Candidatus Promineifilum breve
+1807691	Echinicola rosea
+1808001	Acinetobacter sp. LoGeW2-3
+1811193	Streptococcus pantholopis
+1813019	Campylobacter hepaticus
+1814128	Streptococcus halotolerans
+1826607	Silicimonas algicola
+1834167	Enterococcus sp. 12C11_DIV0727
+1834192	Enterococcus sp. 9D6_DIV0238
+1837130	Bacillus sp. FJAT-14266
+1839799	Streptococcus sp. FDAARGOS_192
+1842540	Methyloversatilis sp. RAC08
+1847728	Companilactobacillus allii
+1848766	Campylobacter ornithocola
+1848904	Capnocytophaga stomatis
+1849015	Arcobacter acticola
+1850093	Hymenobacter nivis
+1850246	Urechidicola croceus
+1850252	Tenacibaculum todarodis
+1851148	Limihaloglobus sulfuriphilus
+1852373	Murdochiella vaginalis
+1852374	Ezakiella massiliensis
+1852377	Actinomyces pacaensis
+1852381	Duodenibacillus massiliensis
+1852390	Corynebacterium fournieri
+1855823	Macrococcoides canis
+1862145	Nisaea acidiphila
+1862358	Corynebacterium choanae
+1868793	Jeotgalibaca porci
+1869241	Nostoc sp. CENA543
+1870984	Anaerococcus mediterraneensis
+1870985	Arabiibacter massiliensis
+1870995	Actinotignum timonense
+1871022	Parolsenella massiliensis
+1871025	Ndongobacter massiliensis
+1871034	Vaginimicrobium propionicum
+1871050	Bosea sp. (in: a-proteobacteria)
+1871109	Neisseria sp. RH3002v2g
+1879050	Acinetobacter wuhouensis
+1882918	Pajaroellobacter abortibovis
+1888195	Streptococcus himalayensis
+1888915	Polaribacter haliotis
+1890302	Bacillus wiedmannii
+1891644	Epidermidibacterium keratini
+1891787	Roseobacter ponti
+1891926	Fuerstiella marisgermanici
+1894969	Micromonospora globbae
+1896175	Polaribacter sp. KT 15
+1896961	Amycolatopsis sp. AA4
+1898749	Candidatus Nitrosomarinus catalina
+1902136	Streptococcus sp. NPS 308
+1902245	Nakamurella antarctica
+1903686	Jeotgalibaca sp. PTS2502
+1908341	Polaribacter litorisediminis
+1911175	Amycolatopsis sp. BJA-103
+1911586	Marinilactibacillus sp. 15R
+1912871	Malaciobacter canalis
+1920422	Paenibacillus sp. FSL H8-0548
+1921001	Candidatus Bealeia paramacronuclearis
+1921421	Geobacillus genomosp. 3
+1922217	Candidatus Erwinia haradaeae
+1922247	Sextaecvirus SEP9
+1922801	Changjiang sobemo-like virus 2
+1930273	Rubripirellula lacrimiformis
+1930546	Sporosarcina sp. P37
+1931275	Neisseria dumasiana
+1932669	Chryseobacterium sp. JV274
+1933044	Edaphobacter flagellatus
+1933880	Glutamicibacter halophytocola
+1936081	Seonamhaeicola sp. S2-3
+1940525	Labilibaculum manganireducens
+1940790	Sedimentisphaera cyanobacteriorum
+1945512	Cellvibrio sp. PSBB023
+1963862	Marispirochaeta aestuarii
+1965571	Erysipelatoclostridium sp. An173
+1967501	Shinella sumterensis
+1969821	Ciceribacter thiooxidans
+1970738	Gilliamella apis
+1972134	endosymbiont of Sipalinus gigas
+1977865	Candidatus Pelagibacter sp. RS40
+1978566	Cryobacterium sp. LW097
+1979401	Thalassovita sp.
+1980930	Sepunavirus SEP1
+1980931	Sepunavirus IPLAC1C
+1980962	Kayvirus rodi
+1981510	Monoglobus pectinilyticus
+1981880	Denitratisoma sp. DHT3
+1982252	Pahexavirus ATCC29399BC
+1982264	Pahexavirus P11
+1982271	Pahexavirus PAD20
+1982272	Pahexavirus PAS50
+1982276	Pahexavirus PHL041M10
+1982626	Faecalibacillus intestinalis
+1985254	Xanthomonas phaseoli
+1987356	Aurantimicrobium photophilum
+2006115	Acinetobacter piscicola
+2012495	Lactobacillus panisapium
+2014076	Bacillus sp. FJAT-42376
+2015076	Chryseobacterium sp. T16E-39
+2017485	Brachybacterium avium
+2020716	Paenibacillus konkukensis
+2021971	Streptococcus respiraculi
+2026188	Bacillus tropicus
+2026199	Paraburkholderia aromaticivorans
+2026255	Corynebacterium hadale
+2027290	Providencia huaxiensis
+2027857	Mariniflexile sp. TRM1-10
+2028343	Rhizobium sp. 11515TR
+2038737	Flavobacterium ardleyense
+2038776	Kaistella flava (ex Peng et al. 2021)
+2041036	Corynebacterium gottingense
+2043170	Paremcibacter congregatus
+2044912	Staphylococcus debuckii
+2045208	Massilia violaceinigra
+2045452	Nocardioides houyundeii
+2048654	Solibacillus sp. R5-41
+2049935	Bacillus sp. Lzh-5
+2051553	Methylobacterium currus
+2055160	Kyrpidia spormannii
+2055947	Corynebacterium heidelbergense
+2057808	Lacinutrix sp. Bg11-31
+2058135	Olleya sp. Bg11-27
+2058136	Planococcus sp. MB-3u-03
+2058152	Klebsiella grimontii
+2058175	Antarcticibacterium flavum
+2068654	Clostridium fermenticellae
+2070463	Lysinibacillus sp. SGAir0095
+2079227	Arthrobacter sp. PGP41
+2079234	Corynebacterium gerontici
+2079535	Corynebacterium liangguodongii
+2080740	Corynebacterium yudongzhengii
+2080757	Corynebacterium pseudopelargi
+2081051	Polynucleobacter sp. MG-5-Ahmo-C2
+2082387	Mesorhizobium sp. Pch-S
+2086577	Lysinibacillus timonensis
+2093824	Candidatus Nanosynbacter lyticus
+2093857	Dysosmobacter welbionis
+2094151	Paramuribaculum intestinale
+2099786	Salicibibacter kimchii
+2099788	Lactobacillus sp. CBA3605
+2099789	Lactobacillus sp. CBA3606
+2107999	Lactobacillus paragasseri
+2108365	Tepiditoga spiralis
+2108399	Pectobacterium punjabense
+2108523	Lawsonibacter asaccharolyticus
+2109687	Oscillibacter sp. PEA192
+2115968	Lysinibacillus capsici
+2115978	Candidatus Phycorickettsia trachydisci
+2126553	Christiangramia fulva
+2126984	Tupanvirus deep ocean
+2144175	Megasphaera stantonii
+2161816	Tessaracoccus timonensis
+2169540	Lysinibacillus sp. 2017
+2170729	Methyloceanibacter sp. wino2
+2172098	Flavobacterium pallidum
+2172099	Saccharobesus litoralis
+2173034	Petrocella atlantisensis
+2175650	Curtobacterium sp. MCLR17_032
+2175864	Streptomyces sp. NHF165
+2184519	Hydrogenophaga sp. NH-16
+2202148	Azospirillum thermophilum
+2202826	Methylobacterium sp. 17Sr1-1
+2202827	Methylobacterium terrae
+2202828	Methylobacterium radiodurans
+2203205	Streptomyces sp. WAC 01529
+2203724	Oenococcus sicerae
+2211140	Acidisarcina polymorpha
+2217832	Bacillus sp. JAS24-2
+2230877	Enterococcus sp. DIV2402
+2231053	Bdellovibrio sp. ZAP7
+2249356	Flavobacterium fluviale
+2259340	Paracoccus suum
+2259595	Runella rosea
+2267275	Bartonella krasnovii
+2267521	Chitinophaga caseinilytica
+2268026	Runella sp. SP2
+2269374	Lactobacillus terrae
+2282849	Paenibacillus sp. H1-7
+2283318	Aquirhabdus parva
+2292255	Levilactobacillus suantsaii
+2293317	Candidatus Syntrophocurvum alkaliphilum
+2303332	Cellvibrio sp. KY-GH-1
+2304606	Companilactobacillus zhachilii
+2305220	Streptomyces sp. W1SF4
+2316383	Biomaibacter acetigenes
+2320431	Corynebacterium silvaticum
+2320868	Clostridium manihotivorum
+2321133	Halarcobacter sp.
+2338327	Tsuneonella amylolytica
+2339259	Yersinia hibernica
+2382163	Streptococcus koreensis
+2419772	Apilactobacillus bombintestini
+2419773	Lactococcus allomyrinae
+2420509	Gordonia insulae
+2478464	Enterobacter oligotrophicus
+2479546	Vibrio zhugei
+2479767	Blautia sp. SC05B48
+2482728	Pedobacter sp. G11
+2483110	Clostridium sp. JN-1
+2486272	Nocardioides sp. WS12
+2486273	Sphingopyxis sp. OPL5
+2487072	Epilithonimonas vandammei
+2487892	Corynebacterium urogenitale
+2488810	Ruminiclostridium herbifermentans
+2488819	Corynebacterium endometrii
+2490633	Streptococcus periodonticum
+2490855	Lachnoanaerobaculum gingivalis
+2493639	Fluviispira sanaruensis
+2493671	Mesorhizobium sp. M2A.F.Ca.ET.043.05.1.1
+2495582	Paenibacillus albus
+2495645	Actinobaculum sp. 313
+2496265	Jeotgalibaca ciconiae
+2496866	Nonlabens ponticola
+2496867	Flaviflexus ciconiae
+2498135	Streptomonospora litoralis
+2499157	Aquiluna borgnonia
+2499688	Niallia taxi
+2500547	Apibacter raozihei
+2502784	Flavobacterium cerinum
+2506420	Periweissella cryptocerci
+2506452	Corynebacterium suranareeae
+2507159	Clostridium sp. JN-9
+2507160	Aminipila luticellarii
+2507161	Acidilutibacter cellobiosedens
+2507582	Rhodococcus sp. ABRD24
+2507935	Cohnella abietis
+2509455	Agromyces protaetiae
+2509456	Paenibacillus protaetiae
+2509675	Ktedonosporobacter rubrisoli
+2511069	Synechococcus sp. RSCCF101
+2512240	Sulfolobus sp. S-194
+2518343	Acidovorax sp. JMULE5
+2518605	Segatella hominis
+2527968	Aureliella helgolandensis
+2528037	Eikenella exigua
+2528964	Xanthobacter dioxanivorans
+2529032	Oceanihabitans sp. IOP_32
+2546360	Crocosphaera subtropica
+2547394	Flavobacterium nackdongense
+2547600	Chryseobacterium salivictor
+2559073	Cutibacterium modestum
+2560053	Paracoccus liaowanqingii
+2560436	Asteriusvirus av121Q
+2560628	Mimasvirus CBB
+2562892	Myroides albus
+2563662	Treponema sp. OMZ 906
+2563897	Acinetobacter sp. 10FS3-1
+2564099	Ruminococcus bovis
+2565555	Sphingomonas sp. PAMC26645
+2569541	Desulfosediminicola flagellatus
+2570561	Psychroserpens sp. NJDZ02
+2571746	Trinickia violacea
+2571747	Paraburkholderia acidiphila
+2571750	Vagococcus zengguangii
+2572088	Candidatus Nanosynbacter featherlites
+2572594	Myroides fluvii
+2572923	Vibrio taketomensis
+2575440	Nocardioides jishulii
+2575923	Brevibacterium sp. CS2
+2576307	Caloramator sp. E03
+2576376	Streptococcus sp. 1643
+2576902	Nostoc sp. C052
+2576904	Nostoc sp. TCL26-01
+2576919	Polynucleobacter sp. JS-JIR-II-50
+2583374	Salinibacterium sp. M195
+2583452	Amedibacterium intestinale
+2583584	Streptococcus sp. NCTC 11567
+2583989	Staphylococcus sp. 17KM0847
+2584122	Aureibaculum algae
+2585118	Alistipes communis
+2587808	Cellulosimicrobium protaetiae
+2587862	Vibrio aquimaris
+2589076	Paracoccus sp. AK26
+2589797	Georgenia yuyongxinii
+2589818	Bacillus sp. Cs-700
+2589986	Francisella sp. Scap27
+2589987	Shewanella sp. Scap07
+2590012	Lysinibacillus agricola
+2590022	Sulfurimonas lithotrophica
+2591633	Lysobacter alkalisoli
+2592049	Pontibacter kalidii
+2592345	Olivibacter sp. LS-1
+2594269	Chryseobacterium sp. SNU WT5
+2594494	Lactobacillus sp. PV012
+2594495	Lactobacillus sp. PV034
+2594496	Lactobacillus sp. PV037
+2594883	Radiobacillus deserti
+2596890	Candidatus Uabimicrobium amorphum
+2597659	Gordonia zhaorongruii
+2597660	Tomitella fengzijianii
+2598453	Streptococcus sp. 116-D4
+2599293	Humibacter ginsenosidimutans
+2599308	Crassaminicella thermophila
+2600596	Sideroxydans sp. CL21
+2601677	Tepidiforma bonchosmolovskayae
+2603276	Methylobacterium sp. WL1
+2604537	Altererythrobacter sp. BO-6
+2606626	Sodaliphilus pleomorphus
+2607663	Yersinia canariae
+2608981	Methylomonas rhizoryzae
+2608982	Gimesia benthica
+2610896	Streptococcus sp. LPB0220
+2613965	Pseudooceanicola spongiae
+2615203	Hymenobacter baengnokdamensis
+2615214	Burkholderia perseverans
+2650157	Bacteroides zhangwenhongii
+2651974	Hydrogenophaga sp. BPS33
+2653857	Amycolatopsis sp. YIM 10
+2653858	Desulfopila sp. IMCC35008
+2656760	Apibacter sp. B3706
+2662363	Alistipes sp. dk3624
+2662448	Legionella sp. MW5194
+2663009	Fusobacterium pseudoperiodonticum
+2663859	Aeromicrobium senzhongii
+2664091	Streptococcus sp. zg-86
+2665645	Flavobacterium sp. SLB02
+2666100	Neisseria brasiliensis
+2668067	Marinobacterium sp. LSUCC0821
+2672567	Bacillus aquiflavi
+2672569	Microlunatus sp. Gsoil 973
+2675053	Thiosulfativibrio zosterae
+2675218	Corynebacterium comes
+2675219	Corynebacterium occultum
+2675378	Erwinia sp. E602
+2675524	Mycobacterium sp. DL592
+2675795	Enterobacteriaceae endosymbiont of Plateumaris pusilla
+2675878	Hymenobacter sp. BRD128
+2676077	Sphingobium sp. CAP-1
+2681469	Chlamydiifrater phoenicopteri
+2681986	Blochmannia endosymbiont of Camponotus nipponensis
+2681987	Blochmannia endosymbiont of Colobopsis nipponica
+2682455	Veillonella sp. S12025-13
+2682456	Veillonella nakazawae
+2684405	Corynebacterium poyangense
+2684406	Corynebacterium anserum
+2684469	Streptomyces sp. SCUT-3
+2685834	Parabacteroides chongii
+2686077	Winogradskyella forsetii
+2686078	Winogradskyella schleiferi
+2686360	Cobetia sp. L2A1
+2686361	Polaribacter sp. L3A8
+2686365	Algibacter sp. L1A34
+2690380	Lactobacillus sp. JM1
+2691580	Prevotella sp. Rep29
+2692125	Nanchangia anserum
+2692134	Spirosoma aureum
+2692234	Streptomyces sp. GS7
+2695882	Lactobacillus sp. 3B(2020)
+2696063	Anaerocolumna sedimenticola
+2697010	Winogradskyella helgolandensis
+2697027	Sodalis ligni
+2697565	Brevibacterium limosum
+2698683	Leuconostoc sp. MTCC 10508
+2698828	Sphingomonas lacunae
+2704462	Paenibacillus lycopersici
+2704465	Rhodocytophaga rosea
+2704468	Streptacidiphilus sp. P02-A3a
+2704653	Gilliamella sp. ESL0405
+2705471	Gramella sp. MT6
+2705472	Pseudomonas sp. MTM4
+2706887	Draconibacterium halophilum
+2707174	Enterobacter sp. T2
+2707299	Adlercreutzia hattorii
+2708079	Microbacterium fandaimingii
+2708117	Capnocytophaga endodontalis
+2708346	Jeotgalicoccus sp. WY2
+2708348	Acinetobacter sp. WY4
+2708350	Psychrobacter sp. WY6
+2709392	Corynebacterium qintianiae
+2709394	Corynebacterium lizhenjunii
+2710756	Streptomyces bathyalis
+2714036	Companilactobacillus pabuli
+2714110	Acinetobacter sp. Marseille-Q1620
+2714353	Vescimonas fastidiosa
+2714358	Pusillibacter faecalis
+2714855	Nitrosophilus alvini
+2714930	Erysipelothrix sp. HDW6C
+2714935	Leucobacter viscericola
+2714946	Vagococcus coleopterorum
+2714947	Vagococcus hydrophili
+2714949	Weissella coleopterorum
+2719119	Corynebacterium rouxii
+2722751	Arcanobacterium buesumense
+2722756	Brenneria izadpanahii
+2724150	Romboutsia sp. CE17
+2724527	Parasphingopyxis sp. CP4
+2725560	Kosakonia sp. SMBL-WEM22
+2725666	Mesorhizobium terrae
+2726954	Sarcina sp. JB2
+2728023	Cohnella herbarum
+2731112	Rhizobium sp. NLR16a
+2731377	Alkalicella caledoniensis
+2732067	Usitatibacter rugosus
+2732591	Andhravirus andhra
+2732592	Andhravirus St134
+2732593	Wolbachia endosymbiont of Ctenocephalides felis wCfeT
+2732594	Wolbachia endosymbiont of Ctenocephalides felis wCfeJ
+2733571	Trueperella pecoris
+2734047	Baoshanvirus BS2
+2734053	Sciuriunavirus SscM1
+2734134	Pontusvirus syn19
+2734618	Microbacterium sp. NIBRBAC000506063
+2735133	Herbiconiux sp. SALV-R1
+2735436	Mariniplasma anaerobium
+2736252	Aquimarina sp. TRL1
+2737050	Deinococcus taeanensis
+2738410	Streptomyces sp. A1-5
+2738852	Candidatus Ruthia endofausta
+2739061	Deefgea piscis
+2740185	Geomonas paludis
+2740462	Mucilaginibacter mali
+2742131	Amycolatopsis sp. Hca4
+2742195	Mycoplasma sp. OR1901
+2743001	Salicibibacter cibi
+2744027	Rasiella rasia
+2744515	Mesorhizobium sp. 113-1-2
+2744522	Mesorhizobium sp. L-8-3
+2745153	Chryseobacterium sp. MYb264
+2745498	Pseudomonas zarinae
+2745558	Cellulophaga sp. HaHa_2_95
+2745560	Olleya sp. HaHaR_3_96
+2745563	Polaribacter sp. R2A056_3_33
+2746230	Moritella sp. 24
+2748080	Pseudomonas sp. ABC1
+2748319	Flavobacterium sp. I3-2
+2749962	Lactococcus paracarnosus
+2749991	Nocardia gipuzkoensis
+2751177	Vibrio sp. B1FIG11
+2751178	Vibrio sp. B1FLJ16
+2751313	Koleobacter methoxysyntrophicus
+2752316	Rhodoferax sp. AJA081-3
+2753607	Rhizobacter sp. AJA081-3
+2754725	Corynebacterium incognita
+2755338	Aceticella autotrophica
+2758440	Changpingibacter yushuensis
+2759526	Sphingomonas aliaeris
+2759692	Streptococcus sp. Marseille-Q3533
+2760089	Nocardioides dongkuii
+2760307	Paracoccus sp. MC1862
+2760310	Tessaracoccus sp. MC1865
+2761580	Croceimicrobium hydrocarbonivorans
+2763008	Nocardioides sp. zg-1228
+2763010	Corynebacterium lujinxingii
+2763022	Bacteroides sp. M10
+2763056	Oscillibacter hominis
+2763068	Streptococcus sp. NSJ-72
+2763672	Simiaoa sunii
+2764186	Sphingomonas sabuli
+2764326	Fusobacterium hominis
+2766470	Leuconostoc falkenbergense
+2766537	Caproicibacterium amylolyticum
+2768068	Streptomyces genisteinicus
+2768071	Clavibacter zhangzhiyongii
+2768161	Roseomonas marmotae
+2768834	Corynebacterium zhongnanshanii
+2770551	Yimella sp. cx-51
+2771361	Roseococcus microcysteis
+2775246	Flavobacterium sp. CS20
+2777186	Psychroflexus sp. ALD_RP9
+2777983	Paenibacillus sp. JNUCC-31
+2778078	Corynebacterium sp. FDAARGOS 1242
+2778902	Mucilaginibacter sp. 21P
+2779518	Blautia liquoris
+2781243	Tenacibaculum finnmarkense
+2782163	Candidatus Xianfuyuplasma coldseepsis
+2782213	Synechocystis sp. PCC 7339
+2782567	Paenarthrobacter sp. GOM3
+2785025	Anaeromicropila herbilytica
+2785746	Vibrio sp. VB16
+2789740	Pedobacter endophyticus
+2792977	Gardnerella piotii
+2792979	Gardnerella swidsinskii
+2793010	Ruegeria sp. SCSIO 43209
+2795383	Nitrosopumilus sp. K4
+2798577	Breznakiella homolactica
+2802971	Luteitalea sp. TBR-22
+2804917	Corynebacterium pseudokroppenstedtii
+2806205	Caldicellulosiruptor diazotrophicus
+2806443	Turicibacter sp. TJ11
+2806551	Polaribacter sp. Q13
+2806552	Bulleidia sp. zg-1006
+2806609	Candidatus Gromoviella agglomerans
+2807626	Glaciimonas sp. PAMC28666
+2809031	Marinitoga aeolica
+2810514	Sporosarcina sp. Marseille-Q4063
+2811778	Fenollaria sporofastidiosus
+2812000	Pseudomonas hygromyciniae
+2812647	Methylomonas sp. EFPC1
+2812896	Leptolyngbya sp. 7M
+2813727	Arthrobacter polaris
+2815577	Alkalibacter rhizosphaerae
+2816357	Flavobacterium endoglycinae
+2816859	Arthrobacter sunyaminii
+2816908	Sedimentibacter sp. zth1
+2817969	Gilliamella sp. B3022
+2818390	Sporosarcina sp. Te-1
+2819100	Vibrio sp. SCSIO 43140
+2819101	Vibrio sp. SCSIO 43136
+2819290	Bacillus arachidis
+2819619	Streptococcus toyakuensis
+2820817	Aggregatibacter sp. 2125159857
+2822844	Ferrimonas sp. SCSIO 43195
+2823317	Phascolarctobacterium sp. Marseille-Q4147
+2823693	Caulobacter sp. S6
+2823905	Paenibacillus sp. S25
+2828656	Thermospira aquatica
+2829187	Psychrobacillus sp. INOP01
+2829502	Photobacterium sp. GJ3
+2830782	Flavobacterium okayamense
+2830996	Arthrobacter sp. StoSoilB22
+2835041	Bdellovibrio reynosensis
+2835648	Hymenobacter sp. BT18
+2835869	Paenibacillus sp. 481
+2841257	Halapricum desulfuricans
+2841528	Eubacterium sp. MSJ-33
+2842348	Pseudomonas alvandae
+2842453	Amycolatopsis aidingensis
+2843627	Lazarusvirus am101
+2844380	Collinsella sp. zg1085
+2845094	Webervirus KpNIH2
+2845819	Flavobacterium sp. CECT 9288
+2849779	Aquihabitans sp. G128
+2851598	Pseudarthrobacter sp. L1SW
+2851959	Chloracidobacterium aggregatum
+2855394	Crassaminicella indica
+2856555	Micrococcus porci
+2859516	Gloeocapsopsis dulcis
+2860336	Devosia salina
+2861279	Arthrobacter sp. PAMC25284
+2862509	Paracrocinitomix mangrovi
+2864040	Chryseobacterium sp. LJ668
+2864208	Shewanella mesophila
+2865838	Mesorhizobium sp. AR07
+2866162	Actomonas aquatica
+2866588	Pseudoclavibacter sp. Marseille-Q3772
+2866627	Hydrogenibacillus sp. N12
+2866808	Pseudomonas sp. MM211
+2867238	Qipengyuania psychrotolerans
+2870839	Flavobacterium agricola
+2874213	Oxynema aestuarii
+2874628	Pseudomonas sp. p1(2021b)
+2874846	Candidatus Methanoliparum sp. LAM-1
+2875540	Ferruginibacter albus
+2875764	Macrococcus armenti
+2875962	Candidatus Sulfidibacterium hydrothermale
+2876190	Haloprofundus salilacus
+2877527	Blautia parvula
+2877941	Shinella sp. XGS7
+2879107	Lactobacillus sp. IBH004
+2879149	Lactococcus sp. NH2-7C
+2879427	Streptomyces sp. WA6-1-16
+2879846	Streptomyces halobius
+2879939	Chryseobacterium sp. MEBOG07
+2881052	Methylophaga pinxianii
+2883169	Corynebacterium uberis
+2883998	Lentilactobacillus laojiaonis
+2885633	Flavobacterium sp. N1719
+2885764	Globicatella sp. PHS-GS-PNBC-21-1553
+2886936	Arthrobacter zhangbolii
+2886940	Arthrobacter gengyunqii
+2887345	Borrelia sp. BU AG58
+2890321	Sphingomonas radiodurans
+2891210	Thiothrix litoralis
+2892440	Staphylococcus ratti
+2892541	Lysinibacillus sp. CD3-6
+2892996	Streptomyces sp. SCSIO ZS0520
+2893469	Halomonas sp. 7T
+2893471	Bartonella machadoae
+2893885	Flavobacterium cupriresistens
+2894081	Nocardioides okcheonensis
+2894310	Methylobacterium sp. NMS14P
+2895286	Pedobacter mucosus
+2895486	Pseudomonas sp. B21-040
+2895487	Pseudomonas sp. B21-041
+2895522	Brevibacillus humidisoli
+2895947	Flavobacterium cyclinae
+2896849	Novosphingobium kaempferiae
+2897772	Thauera sp. WB-2
+2897773	Ruania halotolerans
+2899121	Tannockella kyphosi
+2903557	Actinoallomurus sp. NBC_01490
+2903562	Amycolatopsis sp. NBC_01480
+2903563	Amycolatopsis sp. NBC_01488
+2903642	Streptomyces sp. NBC_00258
+2903652	Streptomyces sp. NBC_00448
+2903659	Streptomyces sp. NBC_00503
+2903672	Streptomyces sp. NBC_00696
+2903769	Streptomyces sp. NBC_01198
+2903788	Streptomyces sp. NBC_01235
+2903789	Streptomyces sp. NBC_01236
+2903814	Streptomyces sp. NBC_01288
+2903827	Streptomyces sp. NBC_01334
+2903835	Streptomyces sp. NBC_01353
+2903863	Streptomyces sp. NBC_01431
+2903884	Streptomyces sp. NBC_01485
+2904123	Moraxella sp. ZY210820
+2905121	Flagellimonas sp. HMM57
+2906062	Pseudomonas wenzhouensis
+2906076	Flavobacterium covae
+2906077	Flavobacterium davisii
+2906078	Flavobacterium oreochromis
+2906456	Dyadobacter chenwenxiniae
+2906514	Burkholderia sp. S-53
+2907205	Tellurirhabdus bombi
+2907624	Rhodococcus sp. DMF-1
+2908211	Jeotgalibaca sp. MA1X17-3
+2908646	Vibrio sp. SS-MA-C1-2
+2909249	Erythrobacter aurantius
+2909671	Paenibacillus spongiae
+2909672	Brevibacterium spongiae
+2911520	Methylobacter sp. YRD-M1
+2912187	Solibacillus daqui
+2912228	Staphylococcus shinii
+2912314	Vibrio sp. JC009
+2913614	Prevotella communis
+2913621	Prevotella sp. E9-3
+2918516	Endozoicomonas sp. SCSIO W0465
+2918901	Paenibacillus sp. MBLB1832
+2920386	Christiangramia oceanisediminis
+2920939	Chryseobacterium sp. Y16C
+2921393	Lysinibacillus sp. FSL H8-0500
+2921399	Paenibacillus sp. FSL H8-0537
+2921416	Metasolibacillus sp. FSL K6-0083
+2921447	Terribacillus sp. FSL K6-0262
+2921495	Paenibacillus sp. FSL K6-3182
+2921556	Sporosarcina sp. FSL K6-2383
+2921653	Solibacillus sp. FSL R5-0691
+2921654	Paenibacillus sp. FSL R5-0701
+2921670	Sutcliffiella sp. FSL R7-0096
+2921679	Paenibacillus sp. FSL R7-0272
+2921704	Chryseomicrobium sp. FSL W7-1435
+2921711	Paenibacillus sp. FSL W8-0194
+2921714	Paenibacillus sp. FSL W8-0426
+2923362	Bombilactobacillus folatiphilus
+2923363	Bombilactobacillus thymidiniphilus
+2923364	Apilactobacillus apisilvae
+2924031	Salipaludibacillus sp. LMS25
+2924032	Alkalihalobacillus sp. LMS39
+2924034	Alkalihalobacillus sp. LMS6
+2925411	Sulfurovum sp. XGS-02
+2925830	Nicoliella spurrieriana
+2925841	Shinella sp. H4-D48
+2926907	Abyssalbus ytuae
+2929481	Staphylococcus sp. IVB6181
+2929488	Faecalibacterium sp. IP-1-18
+2929489	Faecalibacterium sp. IP-3-29
+2929493	Faecalibacterium sp. I3-3-89
+2929495	Faecalibacterium sp. I4-3-84
+2929509	Acinetobacter sp. NyZ410
+2930131	Staphylococcus sp. NRL 16/872
+2930219	Clostridium sp. BJN0001
+2931922	Miniphocaeibacter halophilus
+2931976	Halorientalis marina
+2932182	Bombiscardovia apis
+2932183	Xylocopilactobacillus apis
+2932184	Xylocopilactobacillus apicola
+2932250	Hymenobacter sp. 5317J-9
+2932256	Gracilibacillus caseinilyticus
+2932257	Halobacillus salinarum
+2933290	Agrococcus sp. SCSIO52902
+2933797	Blastococcus sp. PRF04-17
+2933872	Ectobacillus sp. JY-23
+2933959	Thermosynechococcus sp. HN-54
+2934315	Anaeropeptidivorans aminofermentans
+2935861	Gordonia sp. PP30
+2937442	Flavobacterium humidisoli
+2937774	Prevotella sp. E15-22
+2937985	Neisseria sp. Marseille-Q6792
+2939437	Deinococcus sp. QL22
+2939494	Rummeliibacillus sp. G93
+2940301	Fructilactobacillus myrtifloralis
+2940302	Fructobacillus americanaquae
+2940492	Acidovorax sp. GBBC 1281
+2942204	Sporosarcina sp. Marseille-Q4943
+2943192	Blastopirellula sp. J2-11
+2949635	Xiashengella succiniciproducens
+2949996	Aquimarina sp. ERC-38
+2949997	Thiomicrorhabdus lithotrophica
+2950074	Acinetobacter sp. C32I
+2951805	Parabacteroides sp. AD58
+2951806	Lentzea sp. HUAS12
+2952932	Thiorhodovibrio litoralis
+2953738	Acinetobacter sp. Z1
+2954513	Streptococcus sp. FSL K6-1323
+2954535	Paenibacillus sp. FSL R7-0345
+2954545	Streptococcus sp. FSL W7-1342
+2954607	Ureibacillus sp. FSL K6-0786
+2954619	Paenibacillus sp. FSL L8-0502
+2954672	Neobacillus sp. FSL H8-0543
+2954679	Paenibacillus sp. FSL K6-2441
+2954685	Paenibacillus sp. FSL L8-0340
+2954686	Paenibacillus sp. FSL L8-0436
+2955382	Aurodevirus hiberniae
+2955559	Buorbuivirus hominis
+2955861	Endlipuvirus intestinihominis
+2961520	Arcobacter roscoffensis
+2961893	Pseudomonas triclosanedens
+2961941	Sphingobacterium sp. LZ7M1
+2963105	Neobacillus sp. Marseille-Q6967
+2963128	Mycoplasma bradburyae
+2966552	Thermocaproicibacter melissae
+2966586	Aneurinibacillus uraniidurans
+2968086	Aeromicrobium duanguangcaii
+2969247	Aeromicrobium wangtongii
+2969821	Fundicoccus culcitae
+2972775	Neisseria sp. Marseille-Q5346
+2972784	Streptococcus sp. Marseille-Q6470
+2973977	Cellulomonas sp. NS3
+2974023	Fontisphaera persica
+2975049	Pseudomonas sp. N3-W
+2975324	Streptococcus sp. FSL R7-0248
+2975349	Streptococcus sp. FSL W8-0197
+2975669	Streptomyces sp. NBC_00151
+2975769	Streptomyces sp. NBC_00536
+2975784	Streptomyces sp. NBC_00588
+2975801	Streptomyces sp. NBC_00663
+2975918	Streptomyces sp. NBC_01717
+2975946	Streptomyces sp. NBC_01803
+2975967	Kribbella sp. NBC_00382
+2975990	Nocardia sp. NBC_00403
+2975993	Nocardia sp. NBC_00565
+2975997	Nocardia sp. NBC_01503
+2976002	Nonomuraea sp. NBC_00507
+2976011	Streptomyces sp. NBC_00669
+2976676	Lactobacillus xylocopicola
+2976809	Aerococcus loyolae
+2976812	Aerococcus sp. Group 1
+2976818	Cloacibacterium sp. TD35
+2976834	Paenibacillus sp. FSL k6-2145
+2976982	Pigmentibacter sp. JX0631
+2979869	Reichenbachiella carrageenanivorans
+2980107	Lacinutrix neustonica
+2981138	Crossiella sp. CA-258035
+2983208	Lactobacillus sp. ESL0677
+2983210	Lactobacillus sp. ESL0680
+2983211	Lactobacillus sp. ESL0681
+2983213	Lactobacillus sp. ESL0684
+2983214	Bifidobacterium sp. ESL0690
+2983220	Bifidobacterium sp. ESL0728
+2983230	Bifidobacterium sp. ESL0775
+2983232	Lactobacillus sp. ESL0785
+2984843	Methylobacterium sp. FF17
+2986767	Sphingobacterium sp. UGAL515B_05
+2986835	Flavobacterium sp. N3904
+2986838	Flavobacterium sp. N502540
+2986919	Paeniglutamicibacter sp. ZC-3
+2986923	Pararhizobium sp. BT-229
+2987701	Arthrobacter sp. YA7-1
+2991418	Vagococcus intermedius
+2991545	Kitasatospora fiedleri
+2991728	Mycobacterium sp. Aquia_213
+2993430	Streptococcus sp. SP4011
+2993455	Lactobacillus isalae
+2993456	Lactiplantibacillus carotarum
+2995145	Gordonia sp. SL306
+2995170	Luteolibacter sp. SL250
+2996261	Arthrobacter sp. MMS18-M83
+2997336	Chryseobacterium sp. CY350
+2999062	Brevibacterium sp. BRM-1
+2999116	Oceanirhabdus sp. W0125-5
+3002436	Kribbella sp. CA-293567
+3002900	Flavobacterium praedii
+3003229	Brevibacillus sp. NSP2.1
+3003256	Flavobacterium marginilacus
+3003260	Flavobacterium gelatinilyticum
+3003348	Candidatus Chlorohelix allophototropha
+3003351	Pseudomonas sp. GXZC
+3003601	Peptostreptococcus equinus
+3004092	Kitasatospora sp. HUAS 3-15
+3004093	Streptomyces camelliae
+3004095	Citricoccus sp. NR2
+3004105	Candidatus Mycoplasma mahonii
+3015151	Micromonospora sp. WMMD882
+3015152	Micromonospora sp. WMMD812
+3015170	Zunongwangia sp. HRR-M8
+3015996	Caulobacter sp. NIBR2454
+3016006	Roseibium sp. Sym1
+3016050	Vulcanimicrobium alpinum
+3016339	Flavobacterium lacustre
+3016342	Cutibacterium equinum
+3016343	Peptoniphilus equinus
+3017361	Corynebacterium sp. SCR221107
+3017782	Paracoccus sp. SCSIO 75233
+3017783	Paracoccus sediminicola
+3018339	Micromonospora sp. LH3U1
+3019969	Rheinheimera sp. MM224
+3020056	Sporosarcina sp. B2O-1
+3020715	Photobacterium sp. GSS17
+3020906	Brevibacterium sp. BDJS002
+3022697	Aneurinibacillus sp. Ricciae_BoGa-3
+3023090	Caloramator sp. mosi_1
+3025315	Erythrobacter sp. BLCC-B19
+3025666	Mucilaginibacter sp. KACC 22063
+3025668	Flavobacterium sp. KACC 22763
+3025671	Mucilaginibacter sp. KACC 22773
+3025672	Lacticaseibacillus pabuli
+3026967	Xenorhabdus sp. SF857
+3028070	Claveliimonas bilis
+3028082	Streptococcus sp. 29896
+3028083	Streptococcus sp. 29892
+3028312	Herbaspirillum sp. WKF16
+3028315	Pullulanibacillus sp. KACC 23026
+3028318	Olleya sp. YS
+3029053	Mucilaginibacter sp. SJ
+3029174	Caloramator sp. Dgby_cultured_2
+3029272	Amygdalobacter indicium
+3029274	Amygdalobacter nucleatus
+3030210	Streptomyces sp. WZ-12
+3030492	Thalassotalea hakodatensis
+3031802	Sphingobacterium sp. WM
+3031993	Enterococcus montenegrensis
+3032283	Halospeciosus flavus
+3032582	Microbulbifer sp. MLAF003
+3034016	Candidatus Haliotispira prima
+3035454	Marinobacter sp. LA51
+3035694	Tissierella sp. Yu-01
+3036126	Tepidibacter hydrothermalis
+3036300	Anaerococcus sp. Marseille-Q7828
+3036302	Mobiluncus massiliensis
+3036303	Peptonophilus genitalis
+3036945	Proteiniclasticum sp. QWL-01
+3037479	Nodosilinea sp. E11
+3038077	Streptococcus sp. D7B5
+3039116	Anaerocolumna sp. AGMB13025
+3039159	Bradyrhizobium sp. CB82
+3039851	Amylibacter sp. IMCC11727
+3040204	Pleurocapsa sp. FMAR1
+3041175	Brooklawnia propionicigenes
+3041435	Methylocapsa sp. D3K7
+3041619	Arsenophonus sp. aPb
+3042152	Tsuneonella sp. CC-YZS046
+3042300	Vibrio sp. YMD68
+3042320	Mycolicibacterium sp. ND9-15
+3043441	Pseudomonas sp. P5_109
+3043734	Streptomyces sp. BPTC-684
+3044187	Nocardioides sp. QY071
+3046383	Aristaeella lactis
+3047343	Mimivirus bradfordmassiliense
+3047716	Rheavirus sinusmexicani
+3047871	Neobacillus sp. DY30
+3047875	Neobacillus sp. SuZ13
+3048493	Tritonibacter sp. AK171
+3048582	Cryobacterium sp. 10S3
+3049774	Devosia sp. RR2S18
+3049799	Corynebacterium breve
+3050112	Paenibacillus polygoni
+3050131	Ligilactobacillus cholophilus
+3050384	Microbacterium sp. ET2
+3051121	Aureispira sp. CCB-E
+3052086	Propionimicrobium sp. PCR01-08-3
+3052566	Orthotospovirus arachinecrosis
+3058373	Leptotrichia sp. HMT-225
+3059028	Schaalia sp. HMT-172
+3059030	Stomatobaculum sp. F0698
+3059076	Marivirga sp. BKB1-2
+3059080	Corynebacterium sp. P3-F1
+3059081	Corynebacterium sp. P4-C1
+3059082	Corynebacterium sp. P8-C1
+3059729	Andhravirus besep3
+3059730	Andhravirus sealphi
+3060017	Fadolivirus algeromassiliense
+3060070	Kratosvirus quantuckense
+3061989	Thermoanaerobacterium sp. CMT5567-10
+3062461	Corynebacterium sp. BD556
+3062685	Streptomyces sp. VNUA74
+3062779	Streptomyces sp. XD-27
+3064001	Vibrio sp. SNU_ST1
+3064287	Mycolicibacter sp. MU0083
+3064705	Clostridium sp. JS66
+3065396	Thermocoleostomius sinensis
+3065910	Janthinobacterium sp. J1-1
+3066239	Rickettsiella endosymbiont of Miltochrista miniata
+3066278	Spiroplasma endosymbiont of Cantharis nigra
+3066284	Spiroplasma endosymbiont of Nebria brevicollis
+3066286	Spiroplasma endosymbiont of Crioceris asparagi
+3066305	Spiroplasma endosymbiont of Labia minor
+3066313	Spiroplasma endosymbiont of Zeiraphera isertana
+3066316	Spiroplasma endosymbiont of Andrena trimmerana
+3066319	Spiroplasma endosymbiont of Lasioglossum malachurum
+3067275	Psychrobacter sp. M13
+3068633	Telluria beijingensis
+3068893	Geothrix sp. 21YS21S-2
+3070215	Kineothrix sp. MB12-C1
+3070656	Paludicola sp. MB14-C6
+3070676	Neobacillus sp. PS2-9
+3070678	Neobacillus sp. PS3-34
+3070679	Neobacillus sp. PS3-40
+3070681	Clostridium sp. OS1-26
+3070814	Anaerotignum sp. MB30-C6
+3070995	Sedimentibacter sp. MB35-C1
+3070996	Clostridium sp. MB40-C1
+3070999	Tissierella sp. MB52-C2
+3073092	Paenibacillus sp. D2_2
+3073271	Peribacillus sp. R9-11
+3073563	Flavobacterium sp. 20NA77.7
+3073816	Bacillus sp. NEB1478
+3074378	Corynebacterium sp. Z-1
+3075823	Hwangdonia sp. SCSIO 19198
+3075927	Umezawaea sp. Da 62-37
+3077584	Streptococcus sp. DTU_2020_1001019_1_SI_AUS_MUR_006
+3077585	Bacillus sp. DTU_2020_1000418_1_SI_GHA_SEK_038
+3077590	Neisseria sp. DTU_2021_1001991_1_SI_NGA_ILE_055
+3077723	Streptococcus sp. DTU_2020_1000888_1_SI_GRL_NUU_041A
+3077789	Domibacillus sp. DTU_2020_1001157_1_SI_ALB_TIR_016
+3077946	Candidatus Endowatersipora endosymbiont of Watersipora subatra
+3078812	Aerococcus tenax
+3080012	Bradyrhizobium sp. BWC-3-1
+3080057	Bosea sp. 685
+3081222	Corynebacterium sp. UMB2355A
+3081231	Ottowia sp. SB7-C50
+3081750	Anaerocolumna sp. AGMB13020
+3093660	Deinococcus sp. AB2017081
+3095606	Acidovorax sp. DW039
+3096219	Prochlorococcus sp. MIT 1307
+3096220	Prochlorococcus sp. MIT 1314
+3098075	Streptococcus sp. S1
+3098076	Streptococcus sp. S5
+3103144	Faecalibacter sp. LW9
+3109030	Vagococcus sp. B2T-5
+3109366	Sedimentibacter sp. MB31-C6
+3113984	Qipengyuania sp. HL-TH1
+3114296	Emergencia sp. JLR.KK010
+3116594	Chryseobacterium sp. CP-77
+3117552	Bacteroides sp. MSB163
+3118084	Saccharopolyspora sp. SCSIO 74807
+3118085	Streptomyces sp. SCSIO 30461
+3118173	Streptomyces sp. Q6
+3122075	Ralstonia sp. RRA.1
+3123317	Kineothrix sp. IPX-CK
+3127471	Bernardetia sp. Wsw4-3y2
+3127472	Bernardetia sp. ABR2-2B
+3131993	Salinibaculum sp. SYNS191
+3133976	Methylotuvimicrobium sp. KM2
+3135260	Microbacterium sp. LWH13-1.2
+3135646	Niveibacterium sp. SC-1
+3136295	Methanolobus sp. ZRKC5
+3136564	Paraburkholderia sp. IMGN_8
+3136731	Salinicoccus sp. Bachu38
+3137369	Yoonia sp. BS5-3
+3140245	Bradyrhizobium sp. B124
+3141542	Mucilaginibacter sp. CSA2-8R
+3143537	Diaminobutyricibacter sp. McL0608

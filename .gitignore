@@ -1,0 +1,26 @@
+# Raw sequencing data
+/raw_fastq/
+/server_transfer/
+
+# Genome collections and databases
+/databases/
+/metax_custom_db/
+/LebeerLab-isala_pairs-ac59c56/
+/isala_pairs-v1.0.0.zip
+
+# Archives
+/Metagenome_Analysis_Archive/
+/Metagenome_Analysis_Archive.tar.gz
+
+# Temporary test files
+/test.fasta
+/test_header.fasta
+*.Zone.Identifier
+
+# VMGC profiling logs
+/results/VMGC/*.log
+/results/VMGC/*.profile.txt
+
+# General temporary files
+*.tmp
+*.bak
