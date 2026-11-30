@@ -1,7 +1,6 @@
 # Metax-breakthrough
-# Metagenomic Profiling Kraken2, Custom MetaX and VMGC MetaX
 
-## Project overview
+Metagenomic profiling using Kraken2, Custom MetaX and VMGC MetaX.
 
 This project compares species-level metagenomic profiling across six paired whole-genome sequencing (WGS) samples from the ISALA dataset using three approaches:
 
@@ -9,38 +8,39 @@ This project compares species-level metagenomic profiling across six paired whol
 - **Custom MetaX** — MetaX profiling using a custom genome collection.
 - **VMGC MetaX** — MetaX profiling using the VMGC genome collection.
 
-The analysis focuses on the overlap between profiling methods, differences in reported species abundances, and the behavior of the methods for *Lactobacillus crispatus* and non-dominant taxa. Scripts and selected result tables/figures are included to document the analysis. Raw sequencing data, genome collections, databases, logs and large intermediate files are intentionally excluded.
+The analysis focuses on the overlap between profiling methods, differences in reported species abundances, and the behavior of the methods for *Lactobacillus crispatus* and non-dominant taxa.
 
-## Work performed
+## Dataset
 
-1. Prepared and organized the analysis inputs and genome-related files for the profiling workflows.
-2. Ran species-level profiling using Kraken2 and MetaX-based approaches, including a custom genome collection and VMGC-based collection.
-3. Consolidated profiling outputs into comparable sample–taxon tables and checked their structure and consistency.
-4. Compared taxonomic overlap among methods and summarized taxa detected exclusively by or shared between methods.
-5. Compared species abundance estimates using raw and normalized tables and agreement metrics.
-6. Examined *L. crispatus* separately and generated pairwise comparison figures and summary statistics.
-7. Produced scripts, selected result tables and visualizations for reproducibility and interpretation.
+The analysis used 6 WGS samples from the Isala cohort, representing three mother–daughter pairs. Paired 16S and WGS data were available for these samples. The analysis focused on taxonomic profiling of WGS reads and comparison of the resulting species abundance estimates.
 
-## Dataset and analysis scope
+## Methods
 
-- **Samples:** six paired-WGS samples.
-- **Comparison methods:** Kraken2, Custom MetaX, VMGC MetaX.
-- **Taxonomic resolution:** species-level output for the comparison tables.
-- **Main comparisons:** taxonomic overlap, abundance agreement, non-dominant species, and *L. crispatus*.
+### Kraken2
 
-The comparison dataset passed table-level QC: the consolidated dataset contained 4,605 sample–method–taxon records, three profiling methods, six samples and 2,491 TaxIDs; duplicate sample–method–TaxID records and missing TaxIDs were not detected. A separate normalized comparison matrix contains 4,523 rows.
+Kraken2 was run using its standard 8 GB database. The `--memory-mapping` option was used because of local memory limitations.
+
+### Custom MetaX
+
+A custom reference database was constructed using 51 bacterial species identified among the top Kraken2 results. Reference genomes were retrieved from NCBI and used to build a MetaX index.
+
+Note: species included in this database were selected based on Kraken2 results, this configuration may introduce reference-selection bias.
+
+### VMGC MetaX
+
+A second MetaX configuration used a reference database based on vaginal bacterial genomes from the VMGC collection. This provided an additional reference-database configuration for comparison with the custom Kraken2-derived database.
+
+### CST Analysis
+
+A rule-based approach was used to assign preliminary Community State Types (CSTs) based on the relative abundance of characteristic bacterial species. CST assignments were compared between profiling outputs where applicable. 
+
+Note: these assignments should be interpreted as preliminary because of the small sample size and the limited representation of community states in the dataset.
 
 ## Summary of results
 
-### Species overlap
+### *Lactobacillus crispatus abundance comparison*
 
-The union of detected species across samples/methods included 2,488 Kraken2-associated taxa, 27 Custom MetaX-associated taxa and 16 VMGC MetaX-associated taxa in the overlap summary. Thirteen taxa were represented across all three methods in that summary. The overlap tables are provided in `results/comparison/`.
-
-> Overlap summaries should be interpreted in the context of each method's database and reporting behavior. The comparison includes rows with abundance values rounded to zero, where applicable.
-
-### *Lactobacillus crispatus*
-
-*L. crispatus* was the dominant species in all six samples. Mean reported abundance across samples was:
+L. crispatus was the dominant species in all six samples across all three profiling approaches.
 
 | Method | Mean abundance |
 |---|---:|
@@ -48,11 +48,15 @@ The union of detected species across samples/methods included 2,488 Kraken2-asso
 | Custom MetaX | 93.41% |
 | VMGC MetaX | 91.35% |
 
-The dedicated *L. crispatus* tables and figures are included in the repository. VMGC best-fit genome assignments were SGB036 in five samples and SGB006 in one sample; this pattern alone should not be interpreted as evidence of biological strain differences.
+Both MetaX configurations generally produced higher relative abundance estimates for L. crispatus compared with Kraken2. Differences were also observed between the two MetaX configurations, suggesting that the reference database may influence the resulting abundance estimates.
 
-### Non-dominant species abundance agreement
+The main observation is that the dominance of L. crispatus remained consistent despite quantitative differences between profiling approaches.
 
-Pooled mean absolute error (MAE) between methods for non-dominant taxa:
+### Agreement between profiling approaches
+
+Pairwise abundance comparisons were performed to assess differences between the taxonomic profiles generated by the three approaches.
+
+Pooled mean absolute error (MAE) for non-dominant taxa:
 
 | Comparison | MAE | log10 MAE |
 |---|---:|---:|
@@ -60,51 +64,11 @@ Pooled mean absolute error (MAE) between methods for non-dominant taxa:
 | Kraken2 vs VMGC MetaX | 0.236 | 0.180 |
 | Custom MetaX vs VMGC MetaX | 0.702 | 0.306 |
 
-These metrics describe agreement between profiling outputs, not the accuracy of either method against a ground-truth abundance measurement.
+These metrics describe agreement between profiling outputs rather than accuracy against a ground-truth measurement. Among the three comparisons, Kraken2 and VMGC MetaX showed the lowest reported MAE, whereas Kraken2 and Custom MetaX showed the highest. Differences in database composition, taxonomic representation, abundance normalization and method-specific reporting may contribute to the observed discrepancies.
 
 ### CST analysis
 
-CST-related prediction/comparison outputs are included in `results/cst_comparison.csv`, `results/cst_predictions.csv`, and the VMGC-related CST table. The initial comparison of Custom MetaX and Kraken2 CST I assignments showed 100% concordance. Detailed interpretation should be based on the corresponding tables and the full analysis report.
-
-## Figures
-
-### *L. crispatus* comparison
-
-![L. crispatus comparison](results/comparison_crispatus.png)
-
-### Pairwise abundance comparisons
-
-The `results/comparison/final_analysis/` directory contains pairwise scatter plots and log-difference histograms for the three method pairs.
-
-#### Scatter plots
-
-**Kraken2 vs Custom MetaX**
-
-![Kraken2 vs Custom MetaX scatter](results/comparison/final_analysis/log_scatter_Kraken2_vs_Custom_Metax.png)
-
-**Kraken2 vs VMGC MetaX**
-
-![Kraken2 vs VMGC MetaX scatter](results/comparison/final_analysis/log_scatter_Kraken2_vs_VMGC_Metax.png)
-
-**Custom MetaX vs VMGC MetaX**
-
-![Custom MetaX vs VMGC MetaX scatter](results/comparison/final_analysis/log_scatter_Custom_Metax_vs_VMGC_Metax.png)
-
-#### Log-difference histograms
-
-**Kraken2 vs Custom MetaX**
-
-![Kraken2 vs Custom MetaX histogram](results/comparison/final_analysis/log_difference_hist_Kraken2_vs_Custom_Metax.png)
-
-**Kraken2 vs VMGC MetaX**
-
-![Kraken2 vs VMGC MetaX histogram](results/comparison/final_analysis/log_difference_hist_Kraken2_vs_VMGC_Metax.png)
-
-**Custom MetaX vs VMGC MetaX**
-
-![Custom MetaX vs VMGC MetaX histogram](results/comparison/final_analysis/log_difference_hist_Custom_Metax_vs_VMGC_Metax.png)
-
-The same directory also contains a dedicated *L. crispatus* comparison figure and supporting metric tables.
+The initial comparison of Kraken2 and Custom MetaX CST assignments showed 100% concordance for the six analyzed samples, with all samples assigned to CST I. This indicates that the differences in abundance estimates did not change the preliminary CST assignment in this dataset. However, the result does not demonstrate classification accuracy or generalizability to other CSTs. All six samples belonged to the same assigned community state. 
 
 ## Repository structure
 
@@ -121,18 +85,3 @@ The same directory also contains a dedicated *L. crispatus* comparison figure an
 │   └── kraken_species_matrix.csv   # Kraken2 species matrix
 └── .gitignore
 ```
-
-## Scripts
-
-The `scripts/` directory contains utilities for sample/pair handling, download and preparation steps, FASTA formatting, Kraken2 and MetaX execution, species-table cleaning, parsing, and CST analysis. The `results/comparison/` directory also contains scripts used to consolidate and compare profiling outputs.
-
-## Reproducibility and limitations
-
-- The repository contains scripts and selected results, but **does not contain raw reads, genome databases or complete intermediate profiling files**.
-- Re-running the workflows requires access to the relevant input data, reference collections, software and configuration details.
-- Differences in database composition, taxonomic representation and method-specific reporting can influence observed overlap and abundance estimates.
-- Agreement metrics quantify similarity between methods and should not be treated as validation against ground truth.
-
-## Outputs
-
-Selected output tables, comparison metrics, QC tables and figures are organized under `results/`. Workflow scripts are organized under `scripts/`.
