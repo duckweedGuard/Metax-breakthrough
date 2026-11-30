@@ -1,6 +1,8 @@
 import pandas as pd
 import glob
 import os
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 # ==========================================
@@ -99,7 +101,8 @@ plt.title('Доля Lactobacillus crispatus: Kraken2 vs Custom MetaX')
 plt.ylabel('Относительная численность (%)')
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig("results/comparison_crispatus.png", dpi=300)
+plt.savefig("results/comparison_crispatus.png", format="png", dpi=300, bbox_inches="tight")
+plt.close()
 print("График сохранен в results/comparison_crispatus.png")
 
 # Выводим таблицы для отчета
